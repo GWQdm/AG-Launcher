@@ -8,7 +8,7 @@
     "项目文件夹与项目指令，项目内对话严格遵循指令",
     "内置浏览器、图片/视频/文档查看器与图片编辑器",
     "下载管理、通知中心、反馈邮箱与后台保活",
-    "Windows 静默脚本、授权虚拟桌面、真实桌面接管三种方式",
+    "Windows 静默脚本、虚拟桌面、真实桌面接管三种方式",
     "Android 无障碍、屏幕读取、摄像头与屏幕标记",
     "算力拉满才出现闪电，点亮进入 Ultra",
     "Windows 透明底苹果连续曲率圆角图标"
@@ -25,7 +25,7 @@
   "h5": "https://aka.doubaocdn.com/s/aJLuszOIN1",
   "url": "https://aka.doubaocdn.com/s/oGpHXcfzn8",
   "force": false,
-  "site": "https://aka.doubaocdn.com/s/6dOL2aM6aC",
+  "site": "https://aka.doubaocdn.com/s/8DL57Yv7jA",
   "builda": "https://builda-godot-play.poni.fun/cysj2/release/builds/28134118810ce53535a455a2a958981a/?bundleVersion=28134118810ce53535a455a2a958981a&gameId=GD%3A10402108%3A151",
   "sha256": {
     "setup": "2049de6fb8f5692d4c272a1b9b532012602621229b36b439febea6cca4ac9d3f",
