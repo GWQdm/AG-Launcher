@@ -1,8 +1,8 @@
 {
   "version": "1.0.1",
-  "notes": "AG启动台 1.0.1：全屏输入、本地常识问答、翻译指令、token 用量显示。",
-  "windows": "",
-  "android": "",
+  "notes": "AG启动台 1.0.1：新增全屏输入、本地常识问答（时间/日期/星期/生肖/天气/电脑操作/Python/Java）、翻译指令、消息 token 用量显示；修复连接页提示与提示条位置。",
+  "windows": "https://aka.doubaocdn.com/s/haPkvLzEfh",
+  "android": "https://aka.doubaocdn.com/s/GQmWICJIZL",
   "force": false,
   "url": "https://github.com/GWQdm/AG-Launcher"
 }
