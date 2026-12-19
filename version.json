@@ -9,21 +9,22 @@
     "全屏更新弹窗与应用内高速下载，可暂停继续",
     "Windows Setup、Android APK、Linux 三格式同版发布"
   ],
-  "windows": "https://aka.doubaocdn.com/s/lmSxOKarcv",
-  "windowsZip": "https://aka.doubaocdn.com/s/W1Z1ys9Lvg",
-  "android": "https://aka.doubaocdn.com/s/jCj65MPf8m",
-  "linux": "https://aka.doubaocdn.com/s/I8JvYjbEEj",
-  "linuxDeb": "https://aka.doubaocdn.com/s/zZDYe8f00K",
-  "linuxTar": "https://aka.doubaocdn.com/s/IuhMaULDuA",
-  "url": "https://aka.doubaocdn.com/s/lmSxOKarcv",
-  "site": "https://aka.doubaocdn.com/s/jQJoHwMA2U",
+  "windows": "https://aka.doubaocdn.com/s/HfHGIf0eNL",
+  "windowsZip": "https://aka.doubaocdn.com/s/UtavjUihk2",
+  "android": "https://aka.doubaocdn.com/s/AnGGmSgYjm",
+  "linux": "https://aka.doubaocdn.com/s/cgE12Dq0CU",
+  "linuxDeb": "https://aka.doubaocdn.com/s/kTSeAgysLt",
+  "linuxTar": "https://aka.doubaocdn.com/s/kLubgdmOae",
+  "url": "https://aka.doubaocdn.com/s/HfHGIf0eNL",
+  "site": "https://aka.doubaocdn.com/s/VpkMoYSRlz",
+  "builda": "https://builda-godot-play.poni.fun/cysj2/release/builds/ef46b29c874e3aae18bf1448de88bbd4/?bundleVersion=ef46b29c874e3aae18bf1448de88bbd4&gameId=GD%3A10402108%3A151",
   "force": false,
   "sha256": {
-    "windows": "c7998d702aa9a42fe9cc7911c6081a925924b7d950bfeca2592c6654ab77119b",
-    "windowsZip": "2768af2d53d06d88979f43b2b1599238d6ea756c997b45a464465831f707bacb",
-    "android": "81f50554b121f6682815c6765bfa9b843ceed65431aa5b07ddc906fc72bcbc44",
-    "linux": "4f5ce9359187d43fe7014d47ac94539e4308faf32ca8905ca7b5e0b3f464377f",
-    "linuxDeb": "5c1f7a704cc03f1c227afa1674345248065d865dee4a6a3f1ee750bf665df9d9",
-    "linuxTar": "a7eb4f08dd3f8fe8887090056aab051a5936fb2d7edc58ee584c5764819bce35"
+    "windows": "08d74986f1b0bcd0a22234b6d264583e60c989d3748255d03a095f4303da1dfd",
+    "windowsZip": "19cf7e13c7f83af6f49bd5746bc7bc5aab23e05948eddc796f2a1e167dafbfc0",
+    "android": "45be6c034a26077c8dc2ab3a5b453ade3f2e4132f406803911034613d902d5ef",
+    "linux": "68171d1ee994bd7ae5364c130ff0e9953add74fbc45225ef8c4fb8ff982e9685",
+    "linuxDeb": "868803c9ab15a53774d3916dd6a5b16632a9537846be93d6ad82b91f35a2a283",
+    "linuxTar": "ae1c636700ec195cc99b47c7232b34c26d052136eef5d0ba36793171b819a94f"
   }
 }
