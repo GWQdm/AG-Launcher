@@ -1,8 +1,11 @@
 {
-  "version": "1.0.1",
-  "notes": "AG启动台 1.0.1：新增全屏输入、本地常识问答（时间/日期/星期/生肖/天气/电脑操作/Python/Java）、翻译指令、消息 token 用量显示；修复连接页提示与提示条位置。",
-  "windows": "https://aka.doubaocdn.com/s/haPkvLzEfh",
-  "android": "https://aka.doubaocdn.com/s/GQmWICJIZL",
+  "version": "1.0.2",
+  "notes": "AG启动台 1.0.2：安卓端免电脑单机可用；新增 AG 云端问答与联网检索；新增 Linux 端 AppImage/deb/tar.gz；安卓默认云端指向本机 192.168.0.9:18090；修复状态栏与设置显示。",
+  "windows": "https://aka.doubaocdn.com/s/zdl4VHJkUT",
+  "android": "https://aka.doubaocdn.com/s/M8tiP5SrwF",
+  "linux": "https://aka.doubaocdn.com/s/REE4MXeAbV",
+  "linuxDeb": "https://aka.doubaocdn.com/s/cHB1J7svGT",
+  "linuxTar": "https://aka.doubaocdn.com/s/9wczZGlRRW",
   "force": false,
   "url": "https://github.com/GWQdm/AG-Launcher"
 }
