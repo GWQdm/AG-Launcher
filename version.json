@@ -1,12 +1,12 @@
 {
-  "version": "1.0.2",
-  "notes": "AG启动台 1.0.2：安卓端免电脑单机可用；新增 AG 云端问答与联网检索；新增 Linux 端 AppImage/deb/tar.gz；Windows 提供免安装压缩包（解压即用）；安卓默认云端指向本机 192.168.0.9:18090。",
-  "windows": "https://aka.doubaocdn.com/s/8K9raHLGii",
-  "windowsPortable": "https://aka.doubaocdn.com/s/zdl4VHJkUT",
-  "android": "https://aka.doubaocdn.com/s/M8tiP5SrwF",
-  "linux": "https://aka.doubaocdn.com/s/REE4MXeAbV",
-  "linuxDeb": "https://aka.doubaocdn.com/s/cHB1J7svGT",
-  "linuxTar": "https://aka.doubaocdn.com/s/9wczZGlRRW",
+  "version": "1.0.3",
+  "notes": "AG启动台 1.0.3：修复输入框左上角模型/算力按钮无法点击；新增模型与算力浮层；新建或切换对话会立即取消上一轮思考；缩短云端等待时间；修复窄屏排版错位。",
+  "windows": "https://aka.doubaocdn.com/s/XH51S6tTCl",
+  "android": "https://aka.doubaocdn.com/s/apKFcsUzDs",
+  "linux": "https://aka.doubaocdn.com/s/TUejQAeWOV",
+  "linuxDeb": "https://aka.doubaocdn.com/s/5bXrKvykU8",
+  "linuxTar": "https://aka.doubaocdn.com/s/6XEP2FcG9O",
+  "cloud": "https://aka.doubaocdn.com/s/0KeqWoTu3U",
   "force": false,
   "url": "https://github.com/GWQdm/AG-Launcher"
 }
