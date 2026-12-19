@@ -1,12 +1,29 @@
 {
-  "version": "1.0.5",
-  "notes": "AG启动台 1.0.5：修复 Builda 演示模式设置页崩溃；Builda 环境彻底隐藏云端、AI 接口和连接电脑入口，改为纯本地模拟；界面图标全部为透明底 PNG；顶部和设置内均有连接电脑入口；17890 端口防火墙已放行。",
-  "windows": "https://aka.doubaocdn.com/s/1x7rdNXbh6",
-  "android": "https://aka.doubaocdn.com/s/crVLOp2yIL",
-  "linux": "https://aka.doubaocdn.com/s/sJCBnVls2d",
-  "linuxDeb": "https://aka.doubaocdn.com/s/qP4BXDstbR",
-  "linuxTar": "https://aka.doubaocdn.com/s/KmBY42lVwE",
-  "cloud": "https://aka.doubaocdn.com/s/0KeqWoTu3U",
+  "version": "2.0.0",
+  "latest": "2.0.0",
+  "published": "2026-12-19",
+  "notes": "AG 启动器 2.0.0 全新重构：豆包式主界面与抽屉；国内 / 海外 16 个主流模型按地区推荐；首次进入四步配置；全部选择界面自定义；更多菜单去叉号、点空白返回；全屏更新弹窗；应用内高速下载（进度、暂停/继续/取消、速度折线图）；Windows 提供真正的 Setup 安装程序。",
+  "points": [
+    "豆包式主界面、抽屉与底部输入坞全部重写",
+    "16 个国内 / 海外模型，国内可填海外 API",
+    "全屏更新弹窗与应用内高速下载，可暂停继续",
+    "Windows Setup、Android APK、Linux 三格式同版发布"
+  ],
+  "windows": "https://aka.doubaocdn.com/s/lmSxOKarcv",
+  "windowsZip": "https://aka.doubaocdn.com/s/W1Z1ys9Lvg",
+  "android": "https://aka.doubaocdn.com/s/jCj65MPf8m",
+  "linux": "https://aka.doubaocdn.com/s/I8JvYjbEEj",
+  "linuxDeb": "https://aka.doubaocdn.com/s/zZDYe8f00K",
+  "linuxTar": "https://aka.doubaocdn.com/s/IuhMaULDuA",
+  "url": "https://aka.doubaocdn.com/s/lmSxOKarcv",
+  "site": "https://aka.doubaocdn.com/s/jQJoHwMA2U",
   "force": false,
-  "url": "https://github.com/GWQdm/AG-Launcher"
+  "sha256": {
+    "windows": "c7998d702aa9a42fe9cc7911c6081a925924b7d950bfeca2592c6654ab77119b",
+    "windowsZip": "2768af2d53d06d88979f43b2b1599238d6ea756c997b45a464465831f707bacb",
+    "android": "81f50554b121f6682815c6765bfa9b843ceed65431aa5b07ddc906fc72bcbc44",
+    "linux": "4f5ce9359187d43fe7014d47ac94539e4308faf32ca8905ca7b5e0b3f464377f",
+    "linuxDeb": "5c1f7a704cc03f1c227afa1674345248065d865dee4a6a3f1ee750bf665df9d9",
+    "linuxTar": "a7eb4f08dd3f8fe8887090056aab051a5936fb2d7edc58ee584c5764819bce35"
+  }
 }
