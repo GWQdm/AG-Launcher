@@ -1,7 +1,8 @@
 {
   "version": "1.0.2",
-  "notes": "AG启动台 1.0.2：安卓端免电脑单机可用；新增 AG 云端问答与联网检索；新增 Linux 端 AppImage/deb/tar.gz；安卓默认云端指向本机 192.168.0.9:18090；修复状态栏与设置显示。",
-  "windows": "https://aka.doubaocdn.com/s/zdl4VHJkUT",
+  "notes": "AG启动台 1.0.2：安卓端免电脑单机可用；新增 AG 云端问答与联网检索；新增 Linux 端 AppImage/deb/tar.gz；Windows 提供免安装压缩包（解压即用）；安卓默认云端指向本机 192.168.0.9:18090。",
+  "windows": "https://aka.doubaocdn.com/s/8K9raHLGii",
+  "windowsPortable": "https://aka.doubaocdn.com/s/zdl4VHJkUT",
   "android": "https://aka.doubaocdn.com/s/M8tiP5SrwF",
   "linux": "https://aka.doubaocdn.com/s/REE4MXeAbV",
   "linuxDeb": "https://aka.doubaocdn.com/s/cHB1J7svGT",
