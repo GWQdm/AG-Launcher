@@ -1,1 +1,39 @@
-{"version":"2.2.4","latest":"2.2.4","published":"2026-12-20","notes":"AG 启动器 2.2.4：Windows 安装程序自动检测本机旧版 AG 文件，结束旧进程并清理旧安装目录、快捷方式与卸载项，再替换为最新版；对话、设置与账号数据保留。","windows":"https://aka.doubaocdn.com/s/hgXExmjli4","setup":"https://aka.doubaocdn.com/s/hgXExmjli4","windowsZip":"https://aka.doubaocdn.com/s/pWe0ab69t8","android":"https://aka.doubaocdn.com/s/VrD3ebiMsM","apk":"https://aka.doubaocdn.com/s/VrD3ebiMsM","linux":"https://aka.doubaocdn.com/s/PnPb5dekrU","appimage":"https://aka.doubaocdn.com/s/PnPb5dekrU","linuxDeb":"https://aka.doubaocdn.com/s/BD0lFxAOls","linuxTar":"https://aka.doubaocdn.com/s/F95SuRoBt1","h5":"https://aka.doubaocdn.com/s/Ad2DGqFioT","url":"https://aka.doubaocdn.com/s/hgXExmjli4","force":false,"site":"https://aka.doubaocdn.com/s/u76OFyuGjq","sha256":{"setup":"ca6a693bd4b29634458c60b31e47ebcd1a088e409a7c447caa20bef67656b49c","windows":"ca6a693bd4b29634458c60b31e47ebcd1a088e409a7c447caa20bef67656b49c","windowsZip":"71e17f12abb8cd82db87b2d847a6dc2aa04dd584fee5495e8ddce012ba85ba55","android":"32f2a7c6bad9f541b0648f16cb564556bd6d8fc7a694db5ee6816691feec9cee","apk":"32f2a7c6bad9f541b0648f16cb564556bd6d8fc7a694db5ee6816691feec9cee","appimage":"4851921feb759d1f648eb3a44972ec4d7a6d8f534dccdb1003042b9967661b3f","deb":"4ab7ca71222d9d3a8c5fa7db4cec5920aaa0190e1efafa5cf46adf49eeb8bb0e","tar":"c410e6a7cc8eb890fd0ed5b438a4d6943dbee67cba6a25a4fedfad658f465fa5","h5":"866125917a4ea2683645b8e8f84c661fad9a7a45966fb86d1834c59b43b6a0e4"},"points":["Windows 安装程序自动清理旧版","结束旧进程并删除旧目录","清理旧快捷方式与卸载项","对话与设置数据保留"],"builda":"https://builda-godot-play.poni.fun/cysj2/release/builds/09cd34a4cace9d47899a20ff9caac7c2/?bundleVersion=09cd34a4cace9d47899a20ff9caac7c2&gameId=GD%3A10402108%3A151","buildaVersionId":"e30fc441-e570-5a66-85ea-e547aba6d243"}
+{
+  "version": "2.2.6",
+  "latest": "2.2.6",
+  "published": "2026-12-20",
+  "notes": "AG 启动器 2.2.6：首次设置改为整屏全屏引导，完成后恢复普通窗口；模型与算力合并，可选 AG 本地模型直连 GWQ 本地 DeepSeek；手机端只保留标准布局。Windows 安装程序会自动检测旧版 AG 文件、结束旧进程并清理后替换，对话与设置保留。",
+  "windows": "https://aka.doubaocdn.com/s/Or1FJ0CqoN",
+  "setup": "https://aka.doubaocdn.com/s/Or1FJ0CqoN",
+  "windowsZip": "https://aka.doubaocdn.com/s/YkURTJSjIe",
+  "android": "https://aka.doubaocdn.com/s/DxKO5VsgjF",
+  "apk": "https://aka.doubaocdn.com/s/DxKO5VsgjF",
+  "linux": "https://aka.doubaocdn.com/s/PnPb5dekrU",
+  "appimage": "https://aka.doubaocdn.com/s/PnPb5dekrU",
+  "linuxDeb": "https://aka.doubaocdn.com/s/BD0lFxAOls",
+  "linuxTar": "https://aka.doubaocdn.com/s/F95SuRoBt1",
+  "h5": "https://aka.doubaocdn.com/s/ftg4ouwRal",
+  "url": "https://aka.doubaocdn.com/s/Or1FJ0CqoN",
+  "force": false,
+  "site": "https://aka.doubaocdn.com/s/xTLaUs7PIl",
+  "sha256": {
+    "setup": "15950931e41665dd90f9b6ac0bf35becc6d243e16ba46e17eb9fdeefcd3a6e64",
+    "windows": "15950931e41665dd90f9b6ac0bf35becc6d243e16ba46e17eb9fdeefcd3a6e64",
+    "windowsZip": "ba693f6c1280c3c68819705c7a3c32cbf40fd815579984fd8bbb85a3d95844fc",
+    "android": "ba36c67f9d657e66a8b01dbefdfbb1466ba5a23fd17c80fe765c379d95369e62",
+    "apk": "ba36c67f9d657e66a8b01dbefdfbb1466ba5a23fd17c80fe765c379d95369e62",
+    "appimage": "4851921feb759d1f648eb3a44972ec4d7a6d8f534dccdb1003042b9967661b3f",
+    "deb": "4ab7ca71222d9d3a8c5fa7db4cec5920aaa0190e1efafa5cf46adf49eeb8bb0e",
+    "tar": "c410e6a7cc8eb890fd0ed5b438a4d6943dbee67cba6a25a4fedfad658f465fa5",
+    "h5": ""
+  },
+  "points": [
+    "首次设置整屏全屏",
+    "AG 本地模型直连",
+    "模型与算力合并",
+    "手机端仅标准布局",
+    "安装程序自动替换旧版"
+  ],
+  "builda": "https://builda-godot-play.poni.fun/cysj2/release/builds/f7955b9dbf3a5324c7d936afd64eb46b/?bundleVersion=f7955b9dbf3a5324c7d936afd64eb46b&gameId=GD%3A10402108%3A151",
+  "buildaVersionId": "b0688294-572d-59a8-bbf1-4f4a9bacdcff"
+}
