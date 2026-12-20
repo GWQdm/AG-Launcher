@@ -12,11 +12,11 @@
   "appimage": "https://aka.doubaocdn.com/s/94zVPTLqan",
   "linuxDeb": "https://aka.doubaocdn.com/s/odIcVoSUH5",
   "linuxTar": "https://aka.doubaocdn.com/s/VpnPrkCDDU",
-  "h5": "https://aka.doubaocdn.com/s/3npEKsdHao",
+  "h5": "https://aka.doubaocdn.com/s/Af5kmQpeZr",
   "url": "https://aka.doubaocdn.com/s/3TXIFLNBKA",
   "force": false,
-  "site": "https://aka.doubaocdn.com/s/jdMkgULZ4C",
-  "builda": "https://builda-godot-play.poni.fun/cysj2/release/builds/42808cffac4778cc400c270016932a7e/?bundleVersion=42808cffac4778cc400c270016932a7e&gameId=GD%3A10402108%3A151",
+  "site": "https://aka.doubaocdn.com/s/Yj51EQpsd6",
+  "builda": "https://builda-godot-play.poni.fun/cysj2/release/builds/dadb72c1b49adcae38631ed31a317d16/?bundleVersion=dadb72c1b49adcae38631ed31a317d16&gameId=GD%3A10402108%3A151",
   "sha256": {
     "setup": "6269ae45d2f1fa134e62873a8c5010a6651210607d353b07975090080c9c6a5d",
     "windows": "6269ae45d2f1fa134e62873a8c5010a6651210607d353b07975090080c9c6a5d",
@@ -26,7 +26,7 @@
     "appimage": "263252fb932185dc630c12b5566b4e1ee9647818433df37977167550c572bbf4",
     "deb": "30cf74b557150459dcdf1a0320515047884a80268de94ba5f243174c7144a23b",
     "tar": "0ff25921fc3cab3cee2fa016a46bdc53f9e359ee9b98140a6022c58db93d5710",
-    "h5": "64ce5fff07e1e870795e28377802319925820f4cf4f023508c09356cab6d41ff"
+    "h5": "a0f81914ac81a4c108937eece2fe2073941adb9d9a7aab8bd187b014f0636998"
   },
   "points": [
     "豆包网页版替换百度 AI：后台隐藏访问，只显示正在思考中",
