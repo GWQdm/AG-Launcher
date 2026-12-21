@@ -1,6 +1,6 @@
 {
-  "local": "https://knmmw1-ip-8-152-138-227.tunnelmole.net/v1/guest",
-  "console": "https://knmmw1-ip-8-152-138-227.tunnelmole.net",
-  "updated": "2026-12-21T11:40:00+08:00",
+  "local": "https://n8t13r-ip-8-152-138-227.tunnelmole.net/v1/guest",
+  "console": "https://n8t13r-ip-8-152-138-227.tunnelmole.net",
+  "updated": "2026-12-21T21:55:23+08:00",
   "note": "AG 启动台自动同步的公网入口。隧道重启后只改这里，客户端下次启动自动生效，不必重装。"
 }
