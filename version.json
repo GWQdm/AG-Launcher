@@ -5,10 +5,10 @@
   "summary": "2.5.12：Windows 上线安装版 Setup.exe（向导安装、建快捷方式、可卸载），官网下载主按钮改为安装版，免安装 zip 保留为备选；修复更新弹窗在小屏下无法滚动、升级与取消按钮点不到的问题，并把引导页、确认框、更多面板、设置页、本地模型 API 窗口、下载页的滚动与换行全部补齐。",
   "pubDate": "2026-12-22",
   "published": "2026-12-22",
-  "windows": "https://aka.doubaocdn.com/s/3cXyz9POa8",
+  "windows": "https://aka.doubaocdn.com/s/BfO9vmK05T",
   "windowsZip": "https://aka.doubaocdn.com/s/M8W3D6eONA",
-  "setup": "https://aka.doubaocdn.com/s/3cXyz9POa8",
-  "url": "https://aka.doubaocdn.com/s/3cXyz9POa8",
+  "setup": "https://aka.doubaocdn.com/s/BfO9vmK05T",
+  "url": "https://aka.doubaocdn.com/s/BfO9vmK05T",
   "android": "https://aka.doubaocdn.com/s/AMLy8ktn2a",
   "apk": "https://aka.doubaocdn.com/s/AMLy8ktn2a",
   "linux": "https://aka.doubaocdn.com/s/dOVM2OteKB",
@@ -19,10 +19,10 @@
   "serverVersion": "",
   "force": false,
   "downloads": {
-    "windowsSetup": "https://aka.doubaocdn.com/s/3cXyz9POa8",
-    "setup": "https://aka.doubaocdn.com/s/3cXyz9POa8",
+    "windowsSetup": "https://aka.doubaocdn.com/s/BfO9vmK05T",
+    "setup": "https://aka.doubaocdn.com/s/BfO9vmK05T",
     "windowsZip": "https://aka.doubaocdn.com/s/M8W3D6eONA",
-    "windows": "https://aka.doubaocdn.com/s/3cXyz9POa8",
+    "windows": "https://aka.doubaocdn.com/s/BfO9vmK05T",
     "android": "https://aka.doubaocdn.com/s/AMLy8ktn2a",
     "apk": "https://aka.doubaocdn.com/s/AMLy8ktn2a",
     "linux_appimage": "https://aka.doubaocdn.com/s/dOVM2OteKB",
@@ -31,8 +31,8 @@
     "linux_tar": "https://aka.doubaocdn.com/s/yt7BeRqtfW"
   },
   "sha256": {
-    "setup": "a9074e0e613205d436bba0f0c3a8dec5dae2b49e5097a96c9c5bcb3e9115a429",
-    "windows": "a9074e0e613205d436bba0f0c3a8dec5dae2b49e5097a96c9c5bcb3e9115a429",
+    "setup": "d94a652c1d91f299ea8838fdbe76e8d8e12f474bb21b89bd2c2d8222c162c6cc",
+    "windows": "d94a652c1d91f299ea8838fdbe76e8d8e12f474bb21b89bd2c2d8222c162c6cc",
     "windowsZip": "e58c24abb3d841ea944244e659ecbf39c0c96499175ab3f5ff464a2d2a14206e",
     "apk": "5599c3bd875aceea90f9d929b0d76ec9abd2680e7863e30b5767f687f7473dfd",
     "android": "5599c3bd875aceea90f9d929b0d76ec9abd2680e7863e30b5767f687f7473dfd",
@@ -44,7 +44,7 @@
     "linux_tar": "83ab6bc49307461c4320f73106ba0c527c8f4ee0f049cf1542b871204bbe8e1a"
   },
   "sizes": {
-    "setup": 77729825,
+    "setup": 83259656,
     "windowsZip": 117223065,
     "android": 5293260,
     "linux_appimage": 112574450,
