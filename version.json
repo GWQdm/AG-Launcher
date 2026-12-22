@@ -1,14 +1,14 @@
 {
   "version": "2.5.12",
   "latest": "2.5.12",
-  "notes": "AG 启动台 2.5.12（Windows 安装版 + 全端滚动修复）：① Windows 端正式提供安装程序 AG启动台-2.5.12-Setup-x64.exe：双击后按向导安装，装到当前用户目录 %LOCALAPPDATA%\\Programs\\AG启动台，不需要管理员权限，自动创建桌面与开始菜单快捷方式，并写入系统「应用和功能」卸载项，随时可以干净卸载；安装前会自动结束正在运行的旧进程。② 官网下载页与更新清单都把 Windows 主下载改成安装版 exe（按钮文案「下载 Windows 安装版」），原来那个免安装 zip 保留为第二个备选卡片，想免安装的人仍然可以下。③ 修复更新弹窗（检测到新版本那个全屏窗口）在小屏或高缩放比例下内容撑出屏幕、无法上下滑动、导致「立即升级」和「忽略本次更新」点不到的问题：弹窗改为整体可纵向滚动，更新说明不再内部嵌套滚动，按钮始终能滚到。④ 全端排查显示不全的地方并补齐滚动：首次引导页（setup）在矮窗口下可上下滚动、确认对话框可滚动、更多面板底部留出安全区、设置页在 980×640 与 390×844 下都能滚到底、本地模型 API 窗口四个页面全部可纵向滚动、下载页在窄屏自动换行不横向溢出。⑤ Windows、Android、Linux 全端版本号统一为 2.5.12；安卓 versionCode 51。",
+  "notes": "AG 启动台 2.5.12（Windows 安装版 + 全端滚动修复）：① Windows 端正式提供安装程序 AG启动台-2.5.12-Setup-x64.exe：双击后按向导安装，装到当前用户目录 %LOCALAPPDATA%\\Programs\\AG启动台，不需要管理员权限，自动创建桌面与开始菜单快捷方式，并写入系统「应用和功能」卸载项，随时可以干净卸载；安装前会自动结束正在运行的旧进程，并清理旧版「AG启动器」程序目录。② 官网下载页与更新清单都把 Windows 主下载改成安装版 exe（按钮文案「下载 Windows 安装版」），原来那个免安装 zip 保留为第二个备选卡片，想免安装的人仍然可以下。③ 修复更新弹窗（检测到新版本那个全屏窗口）在小屏或高缩放比例下内容撑出屏幕、无法上下滑动、导致「立即升级」和「忽略本次更新」点不到的问题：弹窗改为整体可纵向滚动，更新说明不再内部嵌套滚动，按钮始终能滚到。④ 全端排查显示不全的地方并补齐滚动：首次引导页（setup）在矮窗口下可上下滚动、确认对话框可滚动、更多面板底部留出安全区、设置页在 980×640 与 390×844 下都能滚到底、本地模型 API 窗口四个页面全部可纵向滚动、下载页在窄屏自动换行不横向溢出。⑤ Windows、Android、Linux 全端版本号统一为 2.5.12；安卓 versionCode 51。",
   "summary": "2.5.12：Windows 上线安装版 Setup.exe（向导安装、建快捷方式、可卸载），官网下载主按钮改为安装版，免安装 zip 保留为备选；修复更新弹窗在小屏下无法滚动、升级与取消按钮点不到的问题，并把引导页、确认框、更多面板、设置页、本地模型 API 窗口、下载页的滚动与换行全部补齐。",
   "pubDate": "2026-12-22",
   "published": "2026-12-22",
-  "windows": "https://aka.doubaocdn.com/s/JURnsGUDnQ",
+  "windows": "https://aka.doubaocdn.com/s/3cXyz9POa8",
   "windowsZip": "https://aka.doubaocdn.com/s/M8W3D6eONA",
-  "setup": "https://aka.doubaocdn.com/s/JURnsGUDnQ",
-  "url": "https://aka.doubaocdn.com/s/JURnsGUDnQ",
+  "setup": "https://aka.doubaocdn.com/s/3cXyz9POa8",
+  "url": "https://aka.doubaocdn.com/s/3cXyz9POa8",
   "android": "https://aka.doubaocdn.com/s/AMLy8ktn2a",
   "apk": "https://aka.doubaocdn.com/s/AMLy8ktn2a",
   "linux": "https://aka.doubaocdn.com/s/dOVM2OteKB",
@@ -19,10 +19,10 @@
   "serverVersion": "",
   "force": false,
   "downloads": {
-    "windowsSetup": "https://aka.doubaocdn.com/s/JURnsGUDnQ",
-    "setup": "https://aka.doubaocdn.com/s/JURnsGUDnQ",
+    "windowsSetup": "https://aka.doubaocdn.com/s/3cXyz9POa8",
+    "setup": "https://aka.doubaocdn.com/s/3cXyz9POa8",
     "windowsZip": "https://aka.doubaocdn.com/s/M8W3D6eONA",
-    "windows": "https://aka.doubaocdn.com/s/JURnsGUDnQ",
+    "windows": "https://aka.doubaocdn.com/s/3cXyz9POa8",
     "android": "https://aka.doubaocdn.com/s/AMLy8ktn2a",
     "apk": "https://aka.doubaocdn.com/s/AMLy8ktn2a",
     "linux_appimage": "https://aka.doubaocdn.com/s/dOVM2OteKB",
@@ -31,8 +31,8 @@
     "linux_tar": "https://aka.doubaocdn.com/s/yt7BeRqtfW"
   },
   "sha256": {
-    "setup": "492f206ced329c1ef98ea8dc65c663e543a5d1674820fc5a114b2dab2d6b03ee",
-    "windows": "492f206ced329c1ef98ea8dc65c663e543a5d1674820fc5a114b2dab2d6b03ee",
+    "setup": "a9074e0e613205d436bba0f0c3a8dec5dae2b49e5097a96c9c5bcb3e9115a429",
+    "windows": "a9074e0e613205d436bba0f0c3a8dec5dae2b49e5097a96c9c5bcb3e9115a429",
     "windowsZip": "e58c24abb3d841ea944244e659ecbf39c0c96499175ab3f5ff464a2d2a14206e",
     "apk": "5599c3bd875aceea90f9d929b0d76ec9abd2680e7863e30b5767f687f7473dfd",
     "android": "5599c3bd875aceea90f9d929b0d76ec9abd2680e7863e30b5767f687f7473dfd",
@@ -44,7 +44,7 @@
     "linux_tar": "83ab6bc49307461c4320f73106ba0c527c8f4ee0f049cf1542b871204bbe8e1a"
   },
   "sizes": {
-    "setup": 83251968,
+    "setup": 77729825,
     "windowsZip": 117223065,
     "android": 5293260,
     "linux_appimage": 112574450,
@@ -53,7 +53,7 @@
   },
   "points": [
     "Windows 新增安装程序 AG启动台-2.5.12-Setup-x64.exe，双击按向导安装，自动创建桌面与开始菜单快捷方式",
-    "安装到当前用户目录，不需要管理员权限；安装前会自动结束旧版本进程",
+    "安装到当前用户目录，不需要管理员权限；安装前会自动结束旧版本进程，并清理旧版「AG启动器」程序目录",
     "安装后在「应用和功能」里可以看到 AG启动台 并可完整卸载",
     "官网下载页主按钮改为「下载 Windows 安装版」，免安装 zip 作为第二个备选卡片保留",
     "修复更新弹窗在小屏 / 高缩放下内容超出、不能上下滑动、升级与忽略按钮点不到的问题",
