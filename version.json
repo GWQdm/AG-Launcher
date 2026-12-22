@@ -1,1 +1,67 @@
-{"version":"2.5.11","latest":"2.5.11","notes":"AG 启动台 2.5.11（全平台检查更新修复 + 本地模型 API 纯色改版）：① 检查更新改为多源并发竞速：同时请求 jsDelivr（cdn / fastly / gcore）、ghproxy 镜像与 GitHub 原始地址共 7 个更新源，谁先返回有效清单就记录下来，再等 1.3 秒宽限窗口收集其它源的应答，最后取版本号最高的清单（同版本取更快到达的），其余请求立即取消，单源超时 6.5 秒；国内手机网络下不再长时间等待后报 Failed to fetch，也不会被个别 CDN 节点缓存的旧清单盖住。② 手机端更容易找到检查更新：设置页把「检查更新」卡片从 16 张卡片的最底部移到最顶部，并在「更多」面板新增「检查更新」入口，点击后直接跳到更新卡片并开始检查。③ 检查失败时会提示具体原因（连接超时 / 无法连接更新服务），并提示可点「打不开？用浏览器打开下载页」；该按钮调用系统浏览器打开下载页（Windows 桌面端与安卓端均支持），下载页本身也会自动多源获取最新版本清单。④ 安卓端修复 APK 版本号：2.5.10 的 APK 因构建脚本未同步版本号，安装后仍显示 2.5.9（versionCode 49），更新检查一直提示有新版本；2.5.11 起 versionName=2.5.11、versionCode=50。⑤ 安卓端点击「立即升级」不再尝试在 WebView 内 blob 下载（安卓 WebView 不支持另存），改为调用原生 openExternal 用系统浏览器下载 APK，下载完成后点击安装包安装；按钮文案为「用浏览器下载 APK」。⑥ 本地模型 API 窗口整体改为纯色扁平界面：去掉全部渐变、发光、毛玻璃与浮动粒子动画，背景、卡片、按钮、标签全部为单色块，部署进度环改为单色描边；密钥展示与锁定、弹窗、Toast、快捷方式提示条一并改为纯色风格。⑦ 更新下载对话框的速度曲线改为纯色折线；Windows、Android、Linux 全端版本号统一为 2.5.11。","summary":"2.5.11 修复全平台检查更新：并发 7 个更新源、1.3 秒宽限窗口内取最高版本，手机端设置页顶部与「更多」面板都能直接检查更新；安卓 APK 版本号修正为 2.5.11 并改用系统浏览器下载安装包；本地模型 API 窗口整体改为纯色扁平界面，去掉渐变与发光效果。","pubDate":"2026-12-22","published":"2026-12-22","windows":"https://aka.doubaocdn.com/s/Mj6DLh5ZLH","windowsZip":"https://aka.doubaocdn.com/s/Mj6DLh5ZLH","setup":"","url":"https://aka.doubaocdn.com/s/Mj6DLh5ZLH","android":"https://aka.doubaocdn.com/s/hkcYEsydsn","apk":"https://aka.doubaocdn.com/s/hkcYEsydsn","linux":"https://aka.doubaocdn.com/s/dOUqhgL9tZ","appimage":"https://aka.doubaocdn.com/s/dOUqhgL9tZ","linuxDeb":"https://aka.doubaocdn.com/s/YIp6K1rGGN","linuxTar":"https://aka.doubaocdn.com/s/6acgXVAc8G","server":"","serverVersion":"","force":false,"downloads":{"windows":"https://aka.doubaocdn.com/s/Mj6DLh5ZLH","windowsZip":"https://aka.doubaocdn.com/s/Mj6DLh5ZLH","android":"https://aka.doubaocdn.com/s/hkcYEsydsn","linux_appimage":"https://aka.doubaocdn.com/s/dOUqhgL9tZ","linux_deb":"https://aka.doubaocdn.com/s/YIp6K1rGGN","linux_tar":"https://aka.doubaocdn.com/s/6acgXVAc8G"},"sha256":{"windows":"bdf12ff192bcba3ca7a09b12ec22b63f135ec0053c4ff77888dfa905435287ca","windowsZip":"bdf12ff192bcba3ca7a09b12ec22b63f135ec0053c4ff77888dfa905435287ca","apk":"3429cf2c7933b6d3a28e3790e7a56e1b0afd53e767d8e94e8d60c22aaf528568","android":"3429cf2c7933b6d3a28e3790e7a56e1b0afd53e767d8e94e8d60c22aaf528568","appimage":"913965ce96f932b33a5f9955652f48d1b23d3cc24a636917f1f6ca7cf00f7f55","deb":"7ea76d4e3a3c2e29f42e987357db32ef48a463cef52fbe76a53bacd782ac7ed6","tar":"4cb839161c4f0f6ff3d18be4b93c0b47ad3e3e305c24eb3817acdc7b4a70a507","linux_appimage":"913965ce96f932b33a5f9955652f48d1b23d3cc24a636917f1f6ca7cf00f7f55","linux_deb":"7ea76d4e3a3c2e29f42e987357db32ef48a463cef52fbe76a53bacd782ac7ed6","linux_tar":"4cb839161c4f0f6ff3d18be4b93c0b47ad3e3e305c24eb3817acdc7b4a70a507"},"sizes":{"windowsZip":119695391,"android":5292787,"linux_appimage":112574446,"linux_deb":77590126,"linux_tar":87707484},"points":["检查更新改为 7 源并发竞速（jsDelivr ×3 + ghproxy 镜像 ×3 + GitHub 原始地址），1.3 秒宽限窗口内取最高版本，不被旧缓存盖住，单个源超时 6.5 秒","手机端设置页把「检查更新」卡片移到最顶部，「更多」面板新增「检查更新」入口，一点直达","检查失败会提示具体原因，并可一键用系统浏览器打开下载页（Windows / Android 均支持）","下载页自动多源获取最新版本清单，始终显示最新下载链接","安卓 APK 版本号修正为 2.5.11（versionCode 50），不再出现装完新版仍提示更新的问题","安卓端升级改为调用系统浏览器下载 APK，下载后点击安装包安装","本地模型 API 窗口改为纯色扁平界面：无渐变、无发光、无毛玻璃，进度环改为单色","更新下载速度曲线改为纯色折线；Windows、Android、Linux 全端同版本 2.5.11"],"site":"https://aka.doubaocdn.com/s/Xh0iGIJJoI","downloadPage":"https://aka.doubaocdn.com/s/Xh0iGIJJoI","updateSite":"https://aka.doubaocdn.com/s/Xh0iGIJJoI"}
+{
+  "version": "2.5.12",
+  "latest": "2.5.12",
+  "notes": "AG 启动台 2.5.12（Windows 安装版 + 全端滚动修复）：① Windows 端正式提供安装程序 AG启动台-2.5.12-Setup-x64.exe：双击后按向导安装，装到当前用户目录 %LOCALAPPDATA%\\Programs\\AG启动台，不需要管理员权限，自动创建桌面与开始菜单快捷方式，并写入系统「应用和功能」卸载项，随时可以干净卸载；安装前会自动结束正在运行的旧进程。② 官网下载页与更新清单都把 Windows 主下载改成安装版 exe（按钮文案「下载 Windows 安装版」），原来那个免安装 zip 保留为第二个备选卡片，想免安装的人仍然可以下。③ 修复更新弹窗（检测到新版本那个全屏窗口）在小屏或高缩放比例下内容撑出屏幕、无法上下滑动、导致「立即升级」和「忽略本次更新」点不到的问题：弹窗改为整体可纵向滚动，更新说明不再内部嵌套滚动，按钮始终能滚到。④ 全端排查显示不全的地方并补齐滚动：首次引导页（setup）在矮窗口下可上下滚动、确认对话框可滚动、更多面板底部留出安全区、设置页在 980×640 与 390×844 下都能滚到底、本地模型 API 窗口四个页面全部可纵向滚动、下载页在窄屏自动换行不横向溢出。⑤ Windows、Android、Linux 全端版本号统一为 2.5.12；安卓 versionCode 51。",
+  "summary": "2.5.12：Windows 上线安装版 Setup.exe（向导安装、建快捷方式、可卸载），官网下载主按钮改为安装版，免安装 zip 保留为备选；修复更新弹窗在小屏下无法滚动、升级与取消按钮点不到的问题，并把引导页、确认框、更多面板、设置页、本地模型 API 窗口、下载页的滚动与换行全部补齐。",
+  "pubDate": "2026-12-22",
+  "published": "2026-12-22",
+  "windows": "https://aka.doubaocdn.com/s/JURnsGUDnQ",
+  "windowsZip": "https://aka.doubaocdn.com/s/M8W3D6eONA",
+  "setup": "https://aka.doubaocdn.com/s/JURnsGUDnQ",
+  "url": "https://aka.doubaocdn.com/s/JURnsGUDnQ",
+  "android": "https://aka.doubaocdn.com/s/AMLy8ktn2a",
+  "apk": "https://aka.doubaocdn.com/s/AMLy8ktn2a",
+  "linux": "https://aka.doubaocdn.com/s/dOVM2OteKB",
+  "appimage": "https://aka.doubaocdn.com/s/dOVM2OteKB",
+  "linuxDeb": "https://aka.doubaocdn.com/s/Ih6oY7p5K4",
+  "linuxTar": "https://aka.doubaocdn.com/s/yt7BeRqtfW",
+  "server": "",
+  "serverVersion": "",
+  "force": false,
+  "downloads": {
+    "windowsSetup": "https://aka.doubaocdn.com/s/JURnsGUDnQ",
+    "setup": "https://aka.doubaocdn.com/s/JURnsGUDnQ",
+    "windowsZip": "https://aka.doubaocdn.com/s/M8W3D6eONA",
+    "windows": "https://aka.doubaocdn.com/s/JURnsGUDnQ",
+    "android": "https://aka.doubaocdn.com/s/AMLy8ktn2a",
+    "apk": "https://aka.doubaocdn.com/s/AMLy8ktn2a",
+    "linux_appimage": "https://aka.doubaocdn.com/s/dOVM2OteKB",
+    "linux": "https://aka.doubaocdn.com/s/dOVM2OteKB",
+    "linux_deb": "https://aka.doubaocdn.com/s/Ih6oY7p5K4",
+    "linux_tar": "https://aka.doubaocdn.com/s/yt7BeRqtfW"
+  },
+  "sha256": {
+    "setup": "492f206ced329c1ef98ea8dc65c663e543a5d1674820fc5a114b2dab2d6b03ee",
+    "windows": "492f206ced329c1ef98ea8dc65c663e543a5d1674820fc5a114b2dab2d6b03ee",
+    "windowsZip": "e58c24abb3d841ea944244e659ecbf39c0c96499175ab3f5ff464a2d2a14206e",
+    "apk": "5599c3bd875aceea90f9d929b0d76ec9abd2680e7863e30b5767f687f7473dfd",
+    "android": "5599c3bd875aceea90f9d929b0d76ec9abd2680e7863e30b5767f687f7473dfd",
+    "appimage": "861605fc6a9a75774c633608311953cb28582000294b6986f244b1f01af3263c",
+    "linux_appimage": "861605fc6a9a75774c633608311953cb28582000294b6986f244b1f01af3263c",
+    "deb": "dda40e4c95a2d0716e99576d2a10327a716483fc29a3286c05c291931e67bd71",
+    "linux_deb": "dda40e4c95a2d0716e99576d2a10327a716483fc29a3286c05c291931e67bd71",
+    "tar": "83ab6bc49307461c4320f73106ba0c527c8f4ee0f049cf1542b871204bbe8e1a",
+    "linux_tar": "83ab6bc49307461c4320f73106ba0c527c8f4ee0f049cf1542b871204bbe8e1a"
+  },
+  "sizes": {
+    "setup": 83251968,
+    "windowsZip": 117223065,
+    "android": 5293260,
+    "linux_appimage": 112574450,
+    "linux_deb": 77468692,
+    "linux_tar": 106107776
+  },
+  "points": [
+    "Windows 新增安装程序 AG启动台-2.5.12-Setup-x64.exe，双击按向导安装，自动创建桌面与开始菜单快捷方式",
+    "安装到当前用户目录，不需要管理员权限；安装前会自动结束旧版本进程",
+    "安装后在「应用和功能」里可以看到 AG启动台 并可完整卸载",
+    "官网下载页主按钮改为「下载 Windows 安装版」，免安装 zip 作为第二个备选卡片保留",
+    "修复更新弹窗在小屏 / 高缩放下内容超出、不能上下滑动、升级与忽略按钮点不到的问题",
+    "首次引导页、确认框、更多面板、设置页、本地模型 API 窗口全部可上下滚动，不再有显示不全",
+    "下载页窄屏自动换行，SHA-256 校验区同步给出安装包与压缩包的校验值",
+    "Windows、Android、Linux 全端同版本 2.5.12，安卓 versionCode 51"
+  ],
+  "site": "https://aka.doubaocdn.com/s/gbK3Abdtpv",
+  "downloadPage": "https://aka.doubaocdn.com/s/gbK3Abdtpv",
+  "updateSite": "https://aka.doubaocdn.com/s/gbK3Abdtpv"
+}
