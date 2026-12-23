@@ -59,7 +59,7 @@
     "对话支持重命名、查看信息、设为主对话与删除：电脑端右键对话或把鼠标移到右侧点三点，手机端长按对话都能打开菜单",
     "Windows 安装版 Setup（x64）、免安装 zip、Android APK、Linux AppImage / deb / tar.gz 同步更新到 2.5.18，安卓 versionCode 57"
   ],
-  "site": "",
-  "downloadPage": "",
-  "updateSite": ""
+  "site": "https://aka.doubaocdn.com/s/TYs6254zVM",
+  "downloadPage": "https://aka.doubaocdn.com/s/TYs6254zVM",
+  "updateSite": "https://aka.doubaocdn.com/s/ccUdEhWaWQ"
 }
