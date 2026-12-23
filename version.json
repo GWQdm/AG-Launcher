@@ -1,68 +1,91 @@
 {
-  "version": "2.5.19",
-  "latest": "2.5.19",
-  "notes": "AG 启动台 2.5.19：① 更新改为软件内直接下载，点击更新后在弹窗里显示进度条、已下载大小、速度与剩余时间，可暂停或取消；下载完成直接调用安装程序。② 不再跳转浏览器下载，只有软件内下载失败时才提示「下载失败（原因），是否前往浏览器下载同一个安装包」。③ Android 端更新包也在软件内下载，完成后调用系统安装器；首次需要允许「安装未知应用」，授权返回后自动继续安装，进度不会丢失。④ Windows 只提供安装版 Setup（x64），不提供免安装压缩包；Android APK、Linux AppImage / deb / tar.gz 同步 2.5.19（Android versionCode 58）。",
-  "summary": "2.5.19 更新包改为软件内直接下载：点击更新后在弹窗里显示进度条、已下载大小、速度与剩余时间，可暂停或取消，下载完成直接安装；不再跳转浏览器，只有软件内下载失败时才提示是否前往浏览器下载同一个安装包。Android 端同样在软件内下载 APK 并调起系统安装器，首次授权「安装未知应用」返回后自动续装。Windows 只提供安装版 Setup EXE，Android、Linux 全端同步 2.5.19。",
+  "version": "2.6.0",
+  "latest": "2.6.0",
+  "notes": "AG 启动台 2.6.0：① 本地模型库扩到 171 个，通用对话、代码、视觉、向量、文档、出图、视频、语音全收进一个列表，每条都写明用途、体积、硬件与许可。② 一键部署搬进「本地模型 API」窗口，点一下就开始下载，进度条常驻底部，可收起继续做别的事。③ 修好独立窗口里创建的 API 调不通：网关会按本机引擎真实地址自动改绑端点，模型名写错会直接列出可用模型。④ 新增可用性检查，逐项检查网关、端口、局域网、防火墙、引擎与密钥绑定，点一下修复常见问题。⑤ 界面语言扩到 18 种，选择后立即生效。Windows 只提供安装版 Setup EXE，Android、Linux 同步 2.6.0（Android versionCode 59）。",
+  "summary": "2.6.0 把 171 个本地模型收进一个模型库，部署搬进独立窗口并支持后台下载；修好了独立窗口创建的 API 无法调用（端点自动改绑）、新增可用性检查与一键修复；界面语言扩到 18 种。Windows 提供安装版 Setup EXE，Android 与 Linux 同步更新。",
   "pubDate": "2026-12-23",
   "published": "2026-12-23",
-  "windows": "https://aka.doubaocdn.com/s/G5jk7z8mtj",
-  "setup": "https://aka.doubaocdn.com/s/G5jk7z8mtj",
-  "url": "https://aka.doubaocdn.com/s/G5jk7z8mtj",
-  "android": "https://aka.doubaocdn.com/s/29WEBaKLep",
-  "apk": "https://aka.doubaocdn.com/s/29WEBaKLep",
-  "linux": "https://aka.doubaocdn.com/s/7umW2U5URh",
-  "appimage": "https://aka.doubaocdn.com/s/7umW2U5URh",
-  "linuxDeb": "https://aka.doubaocdn.com/s/ZC7LoPiKcd",
-  "linuxTar": "https://aka.doubaocdn.com/s/7FymX3Rr8j",
+  "windows": "https://aka.doubaocdn.com/s/pqkzmLcHdp",
+  "setup": "https://aka.doubaocdn.com/s/pqkzmLcHdp",
+  "url": "https://aka.doubaocdn.com/s/pqkzmLcHdp",
+  "android": "https://aka.doubaocdn.com/s/Ybve7e1gAh",
+  "apk": "https://aka.doubaocdn.com/s/Ybve7e1gAh",
+  "linux": "https://aka.doubaocdn.com/s/1W084SWsfk",
+  "appimage": "https://aka.doubaocdn.com/s/1W084SWsfk",
+  "linuxDeb": "https://aka.doubaocdn.com/s/iVlu4OBEvt",
+  "linuxTar": "https://aka.doubaocdn.com/s/gYv084LO1k",
   "server": "",
   "serverVersion": "",
   "force": false,
   "downloads": {
-    "windowsSetup": "https://aka.doubaocdn.com/s/G5jk7z8mtj",
-    "setup": "https://aka.doubaocdn.com/s/G5jk7z8mtj",
-    "windows": "https://aka.doubaocdn.com/s/G5jk7z8mtj",
-    "android": "https://aka.doubaocdn.com/s/29WEBaKLep",
-    "apk": "https://aka.doubaocdn.com/s/29WEBaKLep",
-    "linux_appimage": "https://aka.doubaocdn.com/s/7umW2U5URh",
-    "linux": "https://aka.doubaocdn.com/s/7umW2U5URh",
-    "linux_deb": "https://aka.doubaocdn.com/s/ZC7LoPiKcd",
-    "linux_tar": "https://aka.doubaocdn.com/s/7FymX3Rr8j"
+    "windowsSetup": "https://aka.doubaocdn.com/s/pqkzmLcHdp",
+    "setup": "https://aka.doubaocdn.com/s/pqkzmLcHdp",
+    "windows": "https://aka.doubaocdn.com/s/pqkzmLcHdp",
+    "android": "https://aka.doubaocdn.com/s/Ybve7e1gAh",
+    "apk": "https://aka.doubaocdn.com/s/Ybve7e1gAh",
+    "linux_appimage": "https://aka.doubaocdn.com/s/1W084SWsfk",
+    "linux": "https://aka.doubaocdn.com/s/1W084SWsfk",
+    "linux_deb": "https://aka.doubaocdn.com/s/iVlu4OBEvt",
+    "linux_tar": "https://aka.doubaocdn.com/s/gYv084LO1k"
   },
   "sha256": {
-    "setup": "4af2906df2b5a095a68919a4e8ef48c2d3c7760e16bf382c5109a6a260075a9a",
-    "windows": "4af2906df2b5a095a68919a4e8ef48c2d3c7760e16bf382c5109a6a260075a9a",
-    "apk": "2ed6685a116764c8c9a56ea7a283b27bce02600b87f1527cad207310b8869aeb",
-    "android": "2ed6685a116764c8c9a56ea7a283b27bce02600b87f1527cad207310b8869aeb",
-    "appimage": "4235f043190685e74fd610a13ac66342968c5049ac58b19d2c81873bb81d9f89",
-    "linux_appimage": "4235f043190685e74fd610a13ac66342968c5049ac58b19d2c81873bb81d9f89",
-    "deb": "76e84ef5fd885cbcf13024012316d7eb19d0605d04054ddb4e0e160e078e0147",
-    "linux_deb": "76e84ef5fd885cbcf13024012316d7eb19d0605d04054ddb4e0e160e078e0147",
-    "tar": "d17c0fd9532c9c2c8fe251078a90274159e4b879aaaa6ac004dea2fefbc44fe8",
-    "linux_tar": "d17c0fd9532c9c2c8fe251078a90274159e4b879aaaa6ac004dea2fefbc44fe8"
+    "setup": "344672228f03509408fe169fe8605830cdc6f055545bcec55b005e8789df66c2",
+    "windows": "344672228f03509408fe169fe8605830cdc6f055545bcec55b005e8789df66c2",
+    "apk": "e9cc33860eae9c3edbc1b0200bd99fe70e0bb14656fce1567a7bf819a2a39f1c",
+    "android": "e9cc33860eae9c3edbc1b0200bd99fe70e0bb14656fce1567a7bf819a2a39f1c",
+    "appimage": "0b8e211dcb18db803930a8603041e780d92911aaf126d17e43d2551d08477eb5",
+    "linux_appimage": "0b8e211dcb18db803930a8603041e780d92911aaf126d17e43d2551d08477eb5",
+    "deb": "5383304ba6e8ed727362ef704df16eef104ace6ae461195af692cdba0c1cfb59",
+    "linux_deb": "5383304ba6e8ed727362ef704df16eef104ace6ae461195af692cdba0c1cfb59",
+    "tar": "db49b79fff3f58bb763c85ce27e6f196595f40559daa454533f1c9ffe3a78d5d",
+    "linux_tar": "db49b79fff3f58bb763c85ce27e6f196595f40559daa454533f1c9ffe3a78d5d"
   },
   "sizes": {
-    "setup": 83236703,
-    "android": 5345571,
-    "linux_appimage": 112627676,
-    "linux_deb": 77544784,
-    "linux_tar": 87619648
+    "setup": 83291696,
+    "windows": 83291696,
+    "android": 5364958,
+    "apk": 5364958,
+    "appimage": 112652573,
+    "linux": 112652573,
+    "deb": 78095176,
+    "tar": 87508963
   },
   "points": [
-    "更新改为软件内直接下载：弹窗内显示进度条、已下载大小、实时速度、剩余时间与速度曲线，支持暂停与取消",
-    "不再跳转浏览器下载；只有软件内下载失败时才提示「下载失败（原因），是否前往浏览器下载同一个安装包」",
-    "下载完成直接调用安装程序，Windows 直接运行 Setup，Linux 直接安装对应包，不再需要手动找文件",
-    "Android 端也在软件内下载 APK，完成后调起系统安装器；首次按提示允许安装未知应用，返回后自动继续安装",
-    "设置页移除「用浏览器打开下载页」入口，检查更新失败只提示稍后重试",
-    "Windows 仅提供安装版 Setup（x64），不再生成或展示免安装压缩包；Android APK（versionCode 58）与 Linux AppImage / deb / tar.gz 同步 2.5.19"
+    "本地模型库扩到 171 个，通用对话、代码、视觉、向量、文档、出图、视频、语音分八组排列，每条写明用途、体积、硬件要求与许可，支持搜索与分组筛选",
+    "一键部署搬进「本地模型 API」独立窗口，点部署先确认规格与存放位置，下载在后台进行，底部进度条可收起，不耽误继续用别的地方",
+    "修好独立窗口里创建的 API 调不通：网关按本机推理引擎真实地址自动改绑端点并回写密钥，模型名写错时直接列出已就绪的模型",
+    "新增可用性检查：网关、端口、局域网、防火墙、推理引擎与每条密钥绑定的模型逐项检查，可就地重启网关、开启局域网、放行端口、改绑端点",
+    "API 卡片支持一键复制接口地址、模型名称与端口，从模型库点「用它建 API」会自动选中该模型",
+    "界面语言扩到 18 种并真正生效：简体中文、繁體中文、English、日本語、한국어、Deutsch、Français、Español、Português、Русский、العربية、हिन्दी、ไทย、Tiếng Việt、Bahasa Indonesia、Türkçe、Nederlands、Polski",
+    "Windows 仅提供安装版 Setup（x64），不生成免安装压缩包；Android APK（versionCode 59）与 Linux AppImage / deb / tar.gz 同步 2.6.0"
   ],
   "screenshots": [
-    {"url": "https://aka.doubaocdn.com/s/occ03nlIyo", "title": "对话首页", "desc": "主对话、新建对话、新建工作任务与新建群聊入口，底部一条输入区就能切换对话或工作模式。", "version": "2.5.19"},
-    {"url": "https://aka.doubaocdn.com/s/vloVMhPvMn", "title": "模型与 API", "desc": "云端模型、AG 智能体与本地模型统一在「模型与 API」中管理，每个模型都能单独配置地址、模型名与密钥。", "version": "2.5.19"},
-    {"url": "https://aka.doubaocdn.com/s/XQoI2X77uu", "title": "系统权限", "desc": "定位、摄像头、麦克风、屏幕读取、剪贴板与系统通知默认关闭，逐项开关，也能一键全部关闭。", "version": "2.5.19"},
-    {"url": "https://aka.doubaocdn.com/s/ETwzsULMmi", "title": "对话管理", "desc": "鼠标移到对话右侧点三点或直接右键，就能重命名、查看信息、设为主对话与删除；手机端长按对话即可。", "version": "2.5.19"},
-    {"url": "https://aka.doubaocdn.com/s/pxI8vmcJST", "title": "发现本机模型", "desc": "打开应用自动检查本机可用的模型，发现后询问是否加入，全部在本机运行，不用联网、不用密钥。", "version": "2.5.19"}
+    {
+      "url": "https://aka.doubaocdn.com/s/f6dY3qK0Yt",
+      "title": "本地模型库",
+      "desc": "171 个可在本机运行的模型，按通用、代码、视觉、向量、文档、出图、视频、语音分组，每条都写明用途、体积与硬件要求，点右侧就能部署。",
+      "version": "2.6.0"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/bGXcDTx3vS",
+      "title": "部署一个模型",
+      "desc": "点部署后先看清规格、体积、硬件与存放位置，确认才开始；下载在后台进行，进度条常驻窗口底部，可以收起继续做别的事。",
+      "version": "2.6.0"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/VVd8EZc9zi",
+      "title": "可用性检查",
+      "desc": "网关、端口、局域网、防火墙、推理引擎和每条密钥绑定的模型逐项检查，发现问题就地修复，不用自己猜是哪一层出错。",
+      "version": "2.6.0"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/7u1CAnLbya",
+      "title": "18 种界面语言",
+      "desc": "首次设置里就能选简体中文、繁體中文、English、日本語、한국어、Deutsch、Français、Español、Português、Русский、العربية、हिन्दी、ไทย、Tiếng Việt、Bahasa Indonesia、Türkçe、Nederlands、Polski，选择后立即生效。",
+      "version": "2.6.0"
+    }
   ],
-  "site": "https://aka.doubaocdn.com/s/vXNiKBts1L",
-  "downloadPage": "https://aka.doubaocdn.com/s/vXNiKBts1L",
-  "updateSite": "https://aka.doubaocdn.com/s/LAd6mXU4v7"
+  "site": "https://aka.doubaocdn.com/s/UV5LB319ev",
+  "downloadPage": "https://aka.doubaocdn.com/s/UV5LB319ev",
+  "updateSite": "https://aka.doubaocdn.com/s/UV5LB319ev"
 }
