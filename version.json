@@ -1,1 +1,65 @@
-{"version":"2.5.16","latest":"2.5.16","notes":"AG 启动台 2.5.16：① 设置页把 API 配置与本地模型合并为「AI 模型与 API」，内置 AG 智能体、云端 API 与本地模型都能点「配置」修改地址、密钥与模型名。② 新增「一键部署本地 AI 模型」：选择模型后可查看用途、硬件要求和占用硬盘，选择部署位置，分步显示进度，支持后台部署和取消，全程在应用内完成，不打开网页。③ 模型选择界面去掉「推荐 / 国内 / 海外 / 全部 / 自定义」分栏，直接展示全部可用模型，每项右侧可直接配置。④ AI 现在能看懂图片、视频和音频：图片自动压缩随请求发送，视频自动抽取最多 6 帧，文本类文件直接读取。⑤ 生图、扩图、视频生成全部内置，无需另装内核；内置浏览器、下载管理、AG 虚拟机等组件不在设置页里展示。⑥ 安卓「更多」面板改为两列图标网格，通知详情去掉「发送消息」按钮。⑦ AG 智能体公共通道不可达时自动切换到已配置的可用模型，不再长时间卡在「访问拥堵」。⑧ Windows、Android、Linux 全端版本号统一为 2.5.16，安卓 versionCode 55。","summary":"2.5.16：设置页合并为「AI 模型与 API」，内置与本地模型均可配置；新增应用内一键部署本地 AI 模型（可分步查看、可后台）；模型列表直接展示全部可用模型；AI 可看图、看视频帧与读音频；生图与视频生成内置；安卓「更多」与通知详情改版；AG 内置通道异常时自动切换已配置模型。","pubDate":"2026-12-23","published":"2026-12-23","windows":"https://aka.doubaocdn.com/s/1nEXXChw6f","windowsZip":"https://aka.doubaocdn.com/s/UmxDNAz0gD","setup":"https://aka.doubaocdn.com/s/1nEXXChw6f","url":"https://aka.doubaocdn.com/s/1nEXXChw6f","android":"https://aka.doubaocdn.com/s/JV8j6cxKke","apk":"https://aka.doubaocdn.com/s/JV8j6cxKke","linux":"https://aka.doubaocdn.com/s/98o9bBAunG","appimage":"https://aka.doubaocdn.com/s/98o9bBAunG","linuxDeb":"https://aka.doubaocdn.com/s/GwAUldywu3","linuxTar":"https://aka.doubaocdn.com/s/Erax2K2CPE","server":"","serverVersion":"","force":false,"downloads":{"windowsSetup":"https://aka.doubaocdn.com/s/1nEXXChw6f","setup":"https://aka.doubaocdn.com/s/1nEXXChw6f","windowsZip":"https://aka.doubaocdn.com/s/UmxDNAz0gD","windows":"https://aka.doubaocdn.com/s/1nEXXChw6f","android":"https://aka.doubaocdn.com/s/JV8j6cxKke","apk":"https://aka.doubaocdn.com/s/JV8j6cxKke","linux_appimage":"https://aka.doubaocdn.com/s/98o9bBAunG","linux":"https://aka.doubaocdn.com/s/98o9bBAunG","linux_deb":"https://aka.doubaocdn.com/s/GwAUldywu3","linux_tar":"https://aka.doubaocdn.com/s/Erax2K2CPE"},"points":["设置页「AI 模型与 API」合并展示：内置 AG 智能体、云端 API 与本地模型都能单独点「配置」，不再锁死","新增一键部署本地 AI 模型：选择模型、查看用途/硬件要求/占用硬盘、选择部署位置，分步显示进度，支持后台运行与取消","本地部署全部在应用内完成：自动准备推理引擎、下载模型并接入可用模型列表，不打开网页、不要求另装工具","模型选择界面去掉推荐/国内/海外/全部/自定义分栏，直接展示全部可用模型（含本机模型），每项可直接配置","AI 支持图片、视频与音频：图片自动压缩后随请求发送，视频自动抽取最多 6 帧，文本类文件直接读取","API 配置新增「支持看图与视频帧」「支持直接听音频」选项，按模型能力随请求发送","生图、扩图、视频生成全部内置：未填写在线接口时直接用内置离线画板生成，无需另装内核","内置浏览器、下载管理、打开本地文件、AG 虚拟机等组件不再显示在设置页","通知详情页去掉「发送消息」按钮；安卓端「更多」面板改为两列图标网格并重做展开动画","AG 智能体公共通道异常时不再长时间卡在「访问拥堵」：自动切换到已配置的可用模型，没有可用模型时给出明确提示","Windows 安装版 Setup（x64）、免安装 zip、Android APK、Linux AppImage / deb / tar.gz 同步更新到 2.5.16"],"site":"https://aka.doubaocdn.com/s/UoHMQGUqMc","downloadPage":"https://aka.doubaocdn.com/s/UoHMQGUqMc","updateSite":"https://aka.doubaocdn.com/s/UW4bdDxpnV"}
+{
+  "version": "2.5.17",
+  "latest": "2.5.17",
+  "notes": "AG 启动台 2.5.17：① 算力界面加入 Ultra 专属彩色渐变：只有开启 Ultra 时，算力弹层与模型面板里的算力卡片才显示蓝—紫—粉渐变，滑杆、闪电按钮、标题与底部按钮一起点亮；轻量、标准、深入、极限保持干净纯色。② 全应用文案重新润色：设置、群聊、权限提示、通知、引导页、下载页与历史版本说明换成更自然的表达，去掉生硬的套话。③ 设置分区精简为「模型与 API」「本地模型」「模型能力与权限」，名称一眼能懂。④ 主色保持纯色蓝，弹层和卡片边缘更干净，进一步美化了应用整体外观。⑤ Windows 安装版 Setup（x64）、免安装 zip、Android APK、Linux AppImage / deb / tar.gz 全端同步为 2.5.17，安卓 versionCode 56。",
+  "summary": "2.5.17：Ultra 算力专属彩色渐变（其余档位保持纯色），全应用文案重新润色，设置分区精简为「模型与 API」「本地模型」「模型能力与权限」，进一步美化了应用整体外观；全端同步 2.5.17。",
+  "pubDate": "2026-12-23",
+  "published": "2026-12-23",
+  "windows": "https://aka.doubaocdn.com/s/n7vnBCWm1i",
+  "windowsZip": "https://aka.doubaocdn.com/s/uKfvawZTGB",
+  "setup": "https://aka.doubaocdn.com/s/n7vnBCWm1i",
+  "url": "https://aka.doubaocdn.com/s/n7vnBCWm1i",
+  "android": "https://aka.doubaocdn.com/s/yEhrPwcw0H",
+  "apk": "https://aka.doubaocdn.com/s/yEhrPwcw0H",
+  "linux": "https://aka.doubaocdn.com/s/fojEMlPWKA",
+  "appimage": "https://aka.doubaocdn.com/s/fojEMlPWKA",
+  "linuxDeb": "https://aka.doubaocdn.com/s/NWFUOJs0mr",
+  "linuxTar": "https://aka.doubaocdn.com/s/AhS1adsqlW",
+  "server": "",
+  "serverVersion": "",
+  "force": false,
+  "downloads": {
+    "windowsSetup": "https://aka.doubaocdn.com/s/n7vnBCWm1i",
+    "setup": "https://aka.doubaocdn.com/s/n7vnBCWm1i",
+    "windowsZip": "https://aka.doubaocdn.com/s/uKfvawZTGB",
+    "windows": "https://aka.doubaocdn.com/s/n7vnBCWm1i",
+    "android": "https://aka.doubaocdn.com/s/yEhrPwcw0H",
+    "apk": "https://aka.doubaocdn.com/s/yEhrPwcw0H",
+    "linux_appimage": "https://aka.doubaocdn.com/s/fojEMlPWKA",
+    "linux": "https://aka.doubaocdn.com/s/fojEMlPWKA",
+    "linux_deb": "https://aka.doubaocdn.com/s/NWFUOJs0mr",
+    "linux_tar": "https://aka.doubaocdn.com/s/AhS1adsqlW"
+  },
+  "sha256": {
+    "setup": "0805ebdd82cc40e54caedea8844f56a678033f560b6c6de38653e8cfc2c0d8a3",
+    "windows": "0805ebdd82cc40e54caedea8844f56a678033f560b6c6de38653e8cfc2c0d8a3",
+    "windowsZip": "9137da661eb18b1ee29e7ae911da9a18ba1bc174e4ac59c17d1dbbdfcd76b0d2",
+    "apk": "0a8c3f4e341937d9d092c4370573df7dcc84a09f694c58d140cf452d6eb6cfa1",
+    "android": "0a8c3f4e341937d9d092c4370573df7dcc84a09f694c58d140cf452d6eb6cfa1",
+    "appimage": "11051eb05149aee643452164e9439ce2ae6fc30e96a13da257ef0321d54b3b44",
+    "linux_appimage": "11051eb05149aee643452164e9439ce2ae6fc30e96a13da257ef0321d54b3b44",
+    "deb": "737793a91b4e75b47dd0dfb770a92431d73bf3fec3a4a47f7ab4bd3009d248d4",
+    "linux_deb": "737793a91b4e75b47dd0dfb770a92431d73bf3fec3a4a47f7ab4bd3009d248d4",
+    "tar": "61fd05df67331ebc87837b767dfe63c16f502cd36cc9c6b91723bda3e6bce2fa",
+    "linux_tar": "61fd05df67331ebc87837b767dfe63c16f502cd36cc9c6b91723bda3e6bce2fa"
+  },
+  "sizes": {
+    "setup": 83243580,
+    "windowsZip": 117783151,
+    "android": 5327327,
+    "linux_appimage": 112615587,
+    "linux_deb": 77557878,
+    "linux_tar": 106143118
+  },
+  "points": [
+    "Ultra 算力专属彩色渐变：仅在开启 Ultra 时，算力弹层与模型面板算力卡片显示蓝—紫—粉渐变，滑杆、闪电按钮、标题与底部按钮一起点亮",
+    "轻量、标准、深入、极限四档保持干净纯色，不发光、不模糊，切换档位即刻恢复",
+    "全应用文案重新润色：群聊、权限提示、虚拟桌面、通知、设置、引导页与更新说明换成更自然、更像真人写的表达",
+    "设置分区精简为「模型与 API」「本地模型」「模型能力与权限」，一眼就能找到要改的地方",
+    "应用主色保持纯色蓝，弹层与卡片边缘更干净，进一步美化了应用整体外观",
+    "Windows 安装版 Setup（x64）、免安装 zip、Android APK、Linux AppImage / deb / tar.gz 同步更新到 2.5.17"
+  ],
+  "site": "",
+  "downloadPage": "",
+  "updateSite": ""
+}
