@@ -1,93 +1,68 @@
 {
-  "version": "2.5.18",
-  "latest": "2.5.18",
-  "notes": "AG 启动台 2.5.18：① 修复没有授予权限却仍能调用的问题：定位、摄像头、麦克风、屏幕读取、剪贴板读取与系统通知默认全部关闭，没打开时会直接拒绝并提示去设置里开启；设置页新增「系统权限」分区，支持逐项开关、一键关闭全部，也能跳到系统权限设置。② 输入框新增语音输入：点麦克风就能开始说话，再点一次自动转成文字；手机端与桌面端都支持长按输入框说话，松手后把识别结果插到光标处；识别接口可在 设置 → 模型与 API → 翻译与朗读 → 语音转文字 里填写，没填时复用已配置的模型密钥。③ 对话支持重命名、查看信息、设为主对话和删除：电脑端右键对话或把鼠标移到对话右边点三点，手机端长按对话都能弹出菜单。④ Windows 安装版 Setup（x64）、Android APK（versionCode 57）与 Linux AppImage / deb / tar.gz 全端同步为 2.5.18。",
-  "summary": "2.5.18：系统权限默认全部关闭，未授权时摄像头、麦克风、定位、屏幕读取等会直接拒绝，设置页新增「系统权限」分区可逐项或一键调整；输入框新增语音输入，支持点按与长按说话转文字；对话支持重命名、查看信息、设为主对话与删除，带右键、悬停三点和手机长按菜单；全端同步。",
+  "version": "2.5.19",
+  "latest": "2.5.19",
+  "notes": "AG 启动台 2.5.19：① 更新改为软件内直接下载，点击更新后在弹窗里显示进度条、已下载大小、速度与剩余时间，可暂停或取消；下载完成直接调用安装程序。② 不再跳转浏览器下载，只有软件内下载失败时才提示「下载失败（原因），是否前往浏览器下载同一个安装包」。③ Android 端更新包也在软件内下载，完成后调用系统安装器；首次需要允许「安装未知应用」，授权返回后自动继续安装，进度不会丢失。④ Windows 只提供安装版 Setup（x64），不提供免安装压缩包；Android APK、Linux AppImage / deb / tar.gz 同步 2.5.19（Android versionCode 58）。",
+  "summary": "2.5.19 更新包改为软件内直接下载：点击更新后在弹窗里显示进度条、已下载大小、速度与剩余时间，可暂停或取消，下载完成直接安装；不再跳转浏览器，只有软件内下载失败时才提示是否前往浏览器下载同一个安装包。Android 端同样在软件内下载 APK 并调起系统安装器，首次授权「安装未知应用」返回后自动续装。Windows 只提供安装版 Setup EXE，Android、Linux 全端同步 2.5.19。",
   "pubDate": "2026-12-23",
   "published": "2026-12-23",
-  "windows": "https://aka.doubaocdn.com/s/wefa933vGo",
-  "setup": "https://aka.doubaocdn.com/s/wefa933vGo",
-  "url": "https://aka.doubaocdn.com/s/wefa933vGo",
-  "android": "https://aka.doubaocdn.com/s/Xy2qigVamU",
-  "apk": "https://aka.doubaocdn.com/s/Xy2qigVamU",
-  "linux": "https://aka.doubaocdn.com/s/UtNVUKnnXl",
-  "appimage": "https://aka.doubaocdn.com/s/UtNVUKnnXl",
-  "linuxDeb": "https://aka.doubaocdn.com/s/mHQIhCHw0N",
-  "linuxTar": "https://aka.doubaocdn.com/s/j24XZWNmwW",
+  "windows": "https://aka.doubaocdn.com/s/G5jk7z8mtj",
+  "setup": "https://aka.doubaocdn.com/s/G5jk7z8mtj",
+  "url": "https://aka.doubaocdn.com/s/G5jk7z8mtj",
+  "android": "https://aka.doubaocdn.com/s/29WEBaKLep",
+  "apk": "https://aka.doubaocdn.com/s/29WEBaKLep",
+  "linux": "https://aka.doubaocdn.com/s/7umW2U5URh",
+  "appimage": "https://aka.doubaocdn.com/s/7umW2U5URh",
+  "linuxDeb": "https://aka.doubaocdn.com/s/ZC7LoPiKcd",
+  "linuxTar": "https://aka.doubaocdn.com/s/7FymX3Rr8j",
   "server": "",
   "serverVersion": "",
   "force": false,
   "downloads": {
-    "windowsSetup": "https://aka.doubaocdn.com/s/wefa933vGo",
-    "setup": "https://aka.doubaocdn.com/s/wefa933vGo",
-    "windows": "https://aka.doubaocdn.com/s/wefa933vGo",
-    "android": "https://aka.doubaocdn.com/s/Xy2qigVamU",
-    "apk": "https://aka.doubaocdn.com/s/Xy2qigVamU",
-    "linux_appimage": "https://aka.doubaocdn.com/s/UtNVUKnnXl",
-    "linux": "https://aka.doubaocdn.com/s/UtNVUKnnXl",
-    "linux_deb": "https://aka.doubaocdn.com/s/mHQIhCHw0N",
-    "linux_tar": "https://aka.doubaocdn.com/s/j24XZWNmwW"
+    "windowsSetup": "https://aka.doubaocdn.com/s/G5jk7z8mtj",
+    "setup": "https://aka.doubaocdn.com/s/G5jk7z8mtj",
+    "windows": "https://aka.doubaocdn.com/s/G5jk7z8mtj",
+    "android": "https://aka.doubaocdn.com/s/29WEBaKLep",
+    "apk": "https://aka.doubaocdn.com/s/29WEBaKLep",
+    "linux_appimage": "https://aka.doubaocdn.com/s/7umW2U5URh",
+    "linux": "https://aka.doubaocdn.com/s/7umW2U5URh",
+    "linux_deb": "https://aka.doubaocdn.com/s/ZC7LoPiKcd",
+    "linux_tar": "https://aka.doubaocdn.com/s/7FymX3Rr8j"
   },
   "sha256": {
-    "setup": "4dc6af8a1b6d112f34a46b40a7db6d7c55b79b65485db844ea0372e94b0bb3ef",
-    "windows": "4dc6af8a1b6d112f34a46b40a7db6d7c55b79b65485db844ea0372e94b0bb3ef",
-    "apk": "29f4d0d819ac98825d1f1ee24f096cd64e523ad406ecdd2dc2b01080e9021bcc",
-    "android": "29f4d0d819ac98825d1f1ee24f096cd64e523ad406ecdd2dc2b01080e9021bcc",
-    "appimage": "9adb3596b2b8fe865042f1b1dfb46c227a86245d227f66eb6445e4e74f9b9d35",
-    "linux_appimage": "9adb3596b2b8fe865042f1b1dfb46c227a86245d227f66eb6445e4e74f9b9d35",
-    "deb": "e20fae0e42f18857b350e5f6d9ee8ef2546b8e3ccf2d8c811aa525491eb7acf3",
-    "linux_deb": "e20fae0e42f18857b350e5f6d9ee8ef2546b8e3ccf2d8c811aa525491eb7acf3",
-    "tar": "ce8a4eccccbd5722fcd44220f3aa74a53db1bb3aa81ca94405342d5fb6663e38",
-    "linux_tar": "ce8a4eccccbd5722fcd44220f3aa74a53db1bb3aa81ca94405342d5fb6663e38"
+    "setup": "4af2906df2b5a095a68919a4e8ef48c2d3c7760e16bf382c5109a6a260075a9a",
+    "windows": "4af2906df2b5a095a68919a4e8ef48c2d3c7760e16bf382c5109a6a260075a9a",
+    "apk": "2ed6685a116764c8c9a56ea7a283b27bce02600b87f1527cad207310b8869aeb",
+    "android": "2ed6685a116764c8c9a56ea7a283b27bce02600b87f1527cad207310b8869aeb",
+    "appimage": "4235f043190685e74fd610a13ac66342968c5049ac58b19d2c81873bb81d9f89",
+    "linux_appimage": "4235f043190685e74fd610a13ac66342968c5049ac58b19d2c81873bb81d9f89",
+    "deb": "76e84ef5fd885cbcf13024012316d7eb19d0605d04054ddb4e0e160e078e0147",
+    "linux_deb": "76e84ef5fd885cbcf13024012316d7eb19d0605d04054ddb4e0e160e078e0147",
+    "tar": "d17c0fd9532c9c2c8fe251078a90274159e4b879aaaa6ac004dea2fefbc44fe8",
+    "linux_tar": "d17c0fd9532c9c2c8fe251078a90274159e4b879aaaa6ac004dea2fefbc44fe8"
   },
   "sizes": {
-    "setup": 83288849,
-    "android": 5340732,
-    "linux_appimage": 112623700,
-    "linux_deb": 77568620,
-    "linux_tar": 87469061
+    "setup": 83236703,
+    "android": 5345571,
+    "linux_appimage": 112627676,
+    "linux_deb": 77544784,
+    "linux_tar": 87619648
   },
   "points": [
-    "修复未授予权限仍可使用的问题：定位、摄像头、麦克风、屏幕读取、剪贴板读取与系统通知默认全部关闭，未开启时直接拒绝并提示到设置里打开",
-    "设置页新增「系统权限」分区：逐项开关、一键关闭全部权限，桌面端与安卓端都可跳转到系统权限设置",
-    "输入框新增语音输入：点麦克风开始说话，再点一次结束并转成文字；桌面端与手机端都支持长按输入框说话，松开自动转写并插入光标位置",
-    "设置 → 模型与 API → 翻译与朗读 新增「语音转文字」接口配置，没有单独填写时复用已配置的模型密钥",
-    "对话支持重命名、查看信息、设为主对话与删除：电脑端右键对话或把鼠标移到右侧点三点，手机端长按对话都能打开菜单",
-    "Windows 安装版（Setup x64）、Android APK、Linux AppImage / deb / tar.gz 同步更新到 2.5.18，安卓 versionCode 57"
+    "更新改为软件内直接下载：弹窗内显示进度条、已下载大小、实时速度、剩余时间与速度曲线，支持暂停与取消",
+    "不再跳转浏览器下载；只有软件内下载失败时才提示「下载失败（原因），是否前往浏览器下载同一个安装包」",
+    "下载完成直接调用安装程序，Windows 直接运行 Setup，Linux 直接安装对应包，不再需要手动找文件",
+    "Android 端也在软件内下载 APK，完成后调起系统安装器；首次按提示允许安装未知应用，返回后自动继续安装",
+    "设置页移除「用浏览器打开下载页」入口，检查更新失败只提示稍后重试",
+    "Windows 仅提供安装版 Setup（x64），不再生成或展示免安装压缩包；Android APK（versionCode 58）与 Linux AppImage / deb / tar.gz 同步 2.5.19"
   ],
   "screenshots": [
-    {
-      "url": "https://aka.doubaocdn.com/s/p0ux2snZBS",
-      "title": "对话首页",
-      "desc": "主对话、新建对话、新建工作任务与新建群聊入口，底部一条输入区就能切换对话或工作模式。",
-      "version": "2.5.18"
-    },
-    {
-      "url": "https://aka.doubaocdn.com/s/9At2OaDbMD",
-      "title": "模型与算力",
-      "desc": "全部可用模型集中在一个面板，可直接修改地址、模型名与密钥；Ultra 档位保留专属外观。",
-      "version": "2.5.18"
-    },
-    {
-      "url": "https://aka.doubaocdn.com/s/QNM9XdCuAL",
-      "title": "系统权限",
-      "desc": "定位、摄像头、麦克风、屏幕读取、剪贴板与系统通知默认关闭，逐项开关，也能一键全部关闭。",
-      "version": "2.5.18"
-    },
-    {
-      "url": "https://aka.doubaocdn.com/s/qjgBMxr5A3",
-      "title": "对话管理",
-      "desc": "鼠标移到对话右侧点三点或直接右键，就能重命名、查看信息、设为主对话与删除；手机端长按对话即可。",
-      "version": "2.5.18"
-    },
-    {
-      "url": "https://aka.doubaocdn.com/s/L2bRY5BRTV",
-      "title": "发现本机模型",
-      "desc": "打开应用自动检查本机可用的模型，发现后询问是否加入，全部在本机运行，不用联网、不用密钥。",
-      "version": "2.5.18"
-    }
+    {"url": "https://aka.doubaocdn.com/s/occ03nlIyo", "title": "对话首页", "desc": "主对话、新建对话、新建工作任务与新建群聊入口，底部一条输入区就能切换对话或工作模式。", "version": "2.5.19"},
+    {"url": "https://aka.doubaocdn.com/s/vloVMhPvMn", "title": "模型与 API", "desc": "云端模型、AG 智能体与本地模型统一在「模型与 API」中管理，每个模型都能单独配置地址、模型名与密钥。", "version": "2.5.19"},
+    {"url": "https://aka.doubaocdn.com/s/XQoI2X77uu", "title": "系统权限", "desc": "定位、摄像头、麦克风、屏幕读取、剪贴板与系统通知默认关闭，逐项开关，也能一键全部关闭。", "version": "2.5.19"},
+    {"url": "https://aka.doubaocdn.com/s/ETwzsULMmi", "title": "对话管理", "desc": "鼠标移到对话右侧点三点或直接右键，就能重命名、查看信息、设为主对话与删除；手机端长按对话即可。", "version": "2.5.19"},
+    {"url": "https://aka.doubaocdn.com/s/pxI8vmcJST", "title": "发现本机模型", "desc": "打开应用自动检查本机可用的模型，发现后询问是否加入，全部在本机运行，不用联网、不用密钥。", "version": "2.5.19"}
   ],
-  "site": "https://aka.doubaocdn.com/s/5e85Ie1FZu",
-  "downloadPage": "https://aka.doubaocdn.com/s/5e85Ie1FZu",
-  "updateSite": "https://aka.doubaocdn.com/s/VGI32XEoQ9"
+  "site": "https://aka.doubaocdn.com/s/vXNiKBts1L",
+  "downloadPage": "https://aka.doubaocdn.com/s/vXNiKBts1L",
+  "updateSite": "https://aka.doubaocdn.com/s/LAd6mXU4v7"
 }
