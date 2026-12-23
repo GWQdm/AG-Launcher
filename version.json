@@ -59,6 +59,13 @@
     "对话支持重命名、查看信息、设为主对话与删除：电脑端右键对话或把鼠标移到右侧点三点，手机端长按对话都能打开菜单",
     "Windows 安装版 Setup（x64）、免安装 zip、Android APK、Linux AppImage / deb / tar.gz 同步更新到 2.5.18，安卓 versionCode 57"
   ],
+  "screenshots": [
+    {"url": "https://aka.doubaocdn.com/s/p0ux2snZBS", "title": "对话首页", "desc": "主对话、新建对话、新建工作任务与新建群聊入口，底部一条输入区就能切换对话或工作模式。", "version": "2.5.18"},
+    {"url": "https://aka.doubaocdn.com/s/9At2OaDbMD", "title": "模型与算力", "desc": "全部可用模型集中在一个面板，可直接修改地址、模型名与密钥；Ultra 档位保留专属外观。", "version": "2.5.18"},
+    {"url": "https://aka.doubaocdn.com/s/QNM9XdCuAL", "title": "系统权限", "desc": "定位、摄像头、麦克风、屏幕读取、剪贴板与系统通知默认关闭，逐项开关，也能一键全部关闭。", "version": "2.5.18"},
+    {"url": "https://aka.doubaocdn.com/s/qjgBMxr5A3", "title": "对话管理", "desc": "鼠标移到对话右侧点三点或直接右键，就能重命名、查看信息、设为主对话与删除；手机端长按对话即可。", "version": "2.5.18"},
+    {"url": "https://aka.doubaocdn.com/s/L2bRY5BRTV", "title": "发现本机模型", "desc": "打开应用自动检查本机可用的模型，发现后询问是否加入，全部在本机运行，不用联网、不用密钥。", "version": "2.5.18"}
+  ],
   "site": "https://aka.doubaocdn.com/s/TYs6254zVM",
   "downloadPage": "https://aka.doubaocdn.com/s/TYs6254zVM",
   "updateSite": "https://aka.doubaocdn.com/s/ccUdEhWaWQ"
