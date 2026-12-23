@@ -1,12 +1,11 @@
 {
   "version": "2.5.18",
   "latest": "2.5.18",
-  "notes": "AG 启动台 2.5.18：① 修复没有授予权限却仍能调用的问题：定位、摄像头、麦克风、屏幕读取、剪贴板读取与系统通知默认全部关闭，没打开时会直接拒绝并提示去设置里开启；设置页新增「系统权限」分区，支持逐项开关、一键关闭全部，也能跳到系统权限设置。② 输入框新增语音输入：点麦克风就能开始说话，再点一次自动转成文字；手机端与桌面端都支持长按输入框说话，松手后把识别结果插到光标处；识别接口可在 设置 → 模型与 API → 翻译与朗读 → 语音转文字 里填写，没填时复用已配置的模型密钥。③ 对话支持重命名、查看信息、设为主对话和删除：电脑端右键对话或把鼠标移到对话右边点三点，手机端长按对话都能弹出菜单。④ Windows 安装版 Setup（x64）、免安装 zip、Android APK（versionCode 57）与 Linux AppImage / deb / tar.gz 全端同步为 2.5.18。",
+  "notes": "AG 启动台 2.5.18：① 修复没有授予权限却仍能调用的问题：定位、摄像头、麦克风、屏幕读取、剪贴板读取与系统通知默认全部关闭，没打开时会直接拒绝并提示去设置里开启；设置页新增「系统权限」分区，支持逐项开关、一键关闭全部，也能跳到系统权限设置。② 输入框新增语音输入：点麦克风就能开始说话，再点一次自动转成文字；手机端与桌面端都支持长按输入框说话，松手后把识别结果插到光标处；识别接口可在 设置 → 模型与 API → 翻译与朗读 → 语音转文字 里填写，没填时复用已配置的模型密钥。③ 对话支持重命名、查看信息、设为主对话和删除：电脑端右键对话或把鼠标移到对话右边点三点，手机端长按对话都能弹出菜单。④ Windows 安装版 Setup（x64）、Android APK（versionCode 57）与 Linux AppImage / deb / tar.gz 全端同步为 2.5.18。",
   "summary": "2.5.18：系统权限默认全部关闭，未授权时摄像头、麦克风、定位、屏幕读取等会直接拒绝，设置页新增「系统权限」分区可逐项或一键调整；输入框新增语音输入，支持点按与长按说话转文字；对话支持重命名、查看信息、设为主对话与删除，带右键、悬停三点和手机长按菜单；全端同步。",
   "pubDate": "2026-12-23",
   "published": "2026-12-23",
   "windows": "https://aka.doubaocdn.com/s/wefa933vGo",
-  "windowsZip": "https://aka.doubaocdn.com/s/iAkWDy5oS8",
   "setup": "https://aka.doubaocdn.com/s/wefa933vGo",
   "url": "https://aka.doubaocdn.com/s/wefa933vGo",
   "android": "https://aka.doubaocdn.com/s/Xy2qigVamU",
@@ -21,7 +20,6 @@
   "downloads": {
     "windowsSetup": "https://aka.doubaocdn.com/s/wefa933vGo",
     "setup": "https://aka.doubaocdn.com/s/wefa933vGo",
-    "windowsZip": "https://aka.doubaocdn.com/s/iAkWDy5oS8",
     "windows": "https://aka.doubaocdn.com/s/wefa933vGo",
     "android": "https://aka.doubaocdn.com/s/Xy2qigVamU",
     "apk": "https://aka.doubaocdn.com/s/Xy2qigVamU",
@@ -33,7 +31,6 @@
   "sha256": {
     "setup": "4dc6af8a1b6d112f34a46b40a7db6d7c55b79b65485db844ea0372e94b0bb3ef",
     "windows": "4dc6af8a1b6d112f34a46b40a7db6d7c55b79b65485db844ea0372e94b0bb3ef",
-    "windowsZip": "fa75269526ecaac7186fb6d14397cfdecf452f8ea2ed116890f23536bf614941",
     "apk": "29f4d0d819ac98825d1f1ee24f096cd64e523ad406ecdd2dc2b01080e9021bcc",
     "android": "29f4d0d819ac98825d1f1ee24f096cd64e523ad406ecdd2dc2b01080e9021bcc",
     "appimage": "9adb3596b2b8fe865042f1b1dfb46c227a86245d227f66eb6445e4e74f9b9d35",
@@ -45,7 +42,6 @@
   },
   "sizes": {
     "setup": 83288849,
-    "windowsZip": 117794758,
     "android": 5340732,
     "linux_appimage": 112623700,
     "linux_deb": 77568620,
@@ -57,16 +53,41 @@
     "输入框新增语音输入：点麦克风开始说话，再点一次结束并转成文字；桌面端与手机端都支持长按输入框说话，松开自动转写并插入光标位置",
     "设置 → 模型与 API → 翻译与朗读 新增「语音转文字」接口配置，没有单独填写时复用已配置的模型密钥",
     "对话支持重命名、查看信息、设为主对话与删除：电脑端右键对话或把鼠标移到右侧点三点，手机端长按对话都能打开菜单",
-    "Windows 安装版 Setup（x64）、免安装 zip、Android APK、Linux AppImage / deb / tar.gz 同步更新到 2.5.18，安卓 versionCode 57"
+    "Windows 安装版（Setup x64）、Android APK、Linux AppImage / deb / tar.gz 同步更新到 2.5.18，安卓 versionCode 57"
   ],
   "screenshots": [
-    {"url": "https://aka.doubaocdn.com/s/p0ux2snZBS", "title": "对话首页", "desc": "主对话、新建对话、新建工作任务与新建群聊入口，底部一条输入区就能切换对话或工作模式。", "version": "2.5.18"},
-    {"url": "https://aka.doubaocdn.com/s/9At2OaDbMD", "title": "模型与算力", "desc": "全部可用模型集中在一个面板，可直接修改地址、模型名与密钥；Ultra 档位保留专属外观。", "version": "2.5.18"},
-    {"url": "https://aka.doubaocdn.com/s/QNM9XdCuAL", "title": "系统权限", "desc": "定位、摄像头、麦克风、屏幕读取、剪贴板与系统通知默认关闭，逐项开关，也能一键全部关闭。", "version": "2.5.18"},
-    {"url": "https://aka.doubaocdn.com/s/qjgBMxr5A3", "title": "对话管理", "desc": "鼠标移到对话右侧点三点或直接右键，就能重命名、查看信息、设为主对话与删除；手机端长按对话即可。", "version": "2.5.18"},
-    {"url": "https://aka.doubaocdn.com/s/L2bRY5BRTV", "title": "发现本机模型", "desc": "打开应用自动检查本机可用的模型，发现后询问是否加入，全部在本机运行，不用联网、不用密钥。", "version": "2.5.18"}
+    {
+      "url": "https://aka.doubaocdn.com/s/p0ux2snZBS",
+      "title": "对话首页",
+      "desc": "主对话、新建对话、新建工作任务与新建群聊入口，底部一条输入区就能切换对话或工作模式。",
+      "version": "2.5.18"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/9At2OaDbMD",
+      "title": "模型与算力",
+      "desc": "全部可用模型集中在一个面板，可直接修改地址、模型名与密钥；Ultra 档位保留专属外观。",
+      "version": "2.5.18"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/QNM9XdCuAL",
+      "title": "系统权限",
+      "desc": "定位、摄像头、麦克风、屏幕读取、剪贴板与系统通知默认关闭，逐项开关，也能一键全部关闭。",
+      "version": "2.5.18"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/qjgBMxr5A3",
+      "title": "对话管理",
+      "desc": "鼠标移到对话右侧点三点或直接右键，就能重命名、查看信息、设为主对话与删除；手机端长按对话即可。",
+      "version": "2.5.18"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/L2bRY5BRTV",
+      "title": "发现本机模型",
+      "desc": "打开应用自动检查本机可用的模型，发现后询问是否加入，全部在本机运行，不用联网、不用密钥。",
+      "version": "2.5.18"
+    }
   ],
-  "site": "https://aka.doubaocdn.com/s/xwNVzpFXga",
-  "downloadPage": "https://aka.doubaocdn.com/s/xwNVzpFXga",
-  "updateSite": "https://aka.doubaocdn.com/s/S07A7RKDAv"
+  "site": "https://aka.doubaocdn.com/s/M7DVYTLBQs",
+  "downloadPage": "https://aka.doubaocdn.com/s/M7DVYTLBQs",
+  "updateSite": "https://aka.doubaocdn.com/s/gkLKdfc7hi"
 }
