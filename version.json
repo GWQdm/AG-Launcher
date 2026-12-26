@@ -1,1 +1,62 @@
-{"version":"2.7.0","latest":"2.7.0","notes":"AG 启动台 2.7.0：① 新增 PC 桌面宠物：四套内置形象（阿格、小折、岚、栖）和自定义形象，支持 ZIP 导入、喊名字唤醒、彩色跑马灯、默认语音输入、向上展开聊天与语音气泡；内置形象只读，手机端不提供桌宠。② AI 商店继续完善：内置 171 个本地模型条目，可搜索、按用途筛选，写明好处/坏处/内存与占用，已验证 18 个可一键部署，支持自定义安装位置。③ 设置新增「测试版」入口：正式版检查更新照旧；测试版只在主动点入口时检查，有才显示安装按钮，没有提示当前没有测试版，不主动提醒。④ 修复语音输入：首次使用先申请麦克风权限，未配置转写接口时优先使用系统语音识别，说完自动发送。Windows 只提供安装版 Setup，Android versionCode 62，Linux AppImage / deb / tar.gz 三格式同步。","summary":"2.7.0 新增 PC 桌面宠物、形象管理与测试版通道：四套内置形象和自定义形象，支持 ZIP 导入、喊名字唤醒、彩色跑马灯、语音输入和聊天；AI 商店整理 171 个本地模型、18 个可一键部署；修复语音输入权限与识别回退。Windows 安装版 Setup、Android APK（versionCode 62）与 Linux 三格式同步更新。","pubDate":"2026-12-26","published":"2026-12-26","windows":"https://aka.doubaocdn.com/s/zbWdby53VL","setup":"https://aka.doubaocdn.com/s/zbWdby53VL","url":"https://aka.doubaocdn.com/s/zbWdby53VL","android":"https://aka.doubaocdn.com/s/LvhUQFa0oq","apk":"https://aka.doubaocdn.com/s/LvhUQFa0oq","linux":"https://aka.doubaocdn.com/s/XvjpSfMXlp","appimage":"https://aka.doubaocdn.com/s/XvjpSfMXlp","linuxDeb":"https://aka.doubaocdn.com/s/ovNTX7Sm5S","linuxTar":"https://aka.doubaocdn.com/s/j5QtqrBmQF","server":"","serverVersion":"","force":false,"downloads":{"windowsSetup":"https://aka.doubaocdn.com/s/zbWdby53VL","setup":"https://aka.doubaocdn.com/s/zbWdby53VL","windows":"https://aka.doubaocdn.com/s/zbWdby53VL","android":"https://aka.doubaocdn.com/s/LvhUQFa0oq","apk":"https://aka.doubaocdn.com/s/LvhUQFa0oq","linux_appimage":"https://aka.doubaocdn.com/s/XvjpSfMXlp","linux":"https://aka.doubaocdn.com/s/XvjpSfMXlp","linux_deb":"https://aka.doubaocdn.com/s/ovNTX7Sm5S","linux_tar":"https://aka.doubaocdn.com/s/j5QtqrBmQF"},"sha256":{"setup":"154fd6fb891dfd7b821c872966cba630e452b63a6a26f6d6efbd0866a6d139ff","windows":"154fd6fb891dfd7b821c872966cba630e452b63a6a26f6d6efbd0866a6d139ff","apk":"ef7303ed6d16fd67ce1ae273bff397b502064f99e05c83c2d834a62a07220095","android":"ef7303ed6d16fd67ce1ae273bff397b502064f99e05c83c2d834a62a07220095","appimage":"c36ba5a3e1387bdbf39e56d2994d426d973befbc04022bc74e0f6f2c60a75537","linux_appimage":"c36ba5a3e1387bdbf39e56d2994d426d973befbc04022bc74e0f6f2c60a75537","deb":"6a1d6e078fac9c4e4a068392a31d9d8d1a23cbf39a6cbb725275faa4fc5eac90","linux_deb":"6a1d6e078fac9c4e4a068392a31d9d8d1a23cbf39a6cbb725275faa4fc5eac90","tar":"398d1f143bb10c1040d796040342ef79f4ed4f4cf7428ec0d34cd352a510e773","linux_tar":"398d1f143bb10c1040d796040342ef79f4ed4f4cf7428ec0d34cd352a510e773"},"sizes":{"setup":83958826,"windows":83958826,"android":6050785,"apk":6050785,"appimage":113369751,"linux":113369751,"deb":78159124,"tar":106893067},"points":["新增 PC 桌面宠物：桌面常驻、透明置顶，点一下或按 Ctrl+Shift+P 唤醒，形象周围出现彩色流光跑马灯，右下角弹出默认语音输入的输入框","桌宠支持四套内置原创形象（阿格、小折、岚、栖），内置形象只读；可以新建、编辑、删除自定义形象，单独设置名称、身份、唤醒应答、头像、待机/聆听/回答/唤醒素材、声音样音、语速、音调、气泡停留与回答模式","自定义形象支持导入 ZIP 形象包，自动识别 pet.json / manifest.json / persona.json / config.json；图片、MP4 / WebM / MOV、MP3 / WAV / OGG 等素材都可直接使用，素材保存在用户数据目录，不随安装包变大","桌宠支持「形象回答」和「标准回答」：形象回答切换待机、聆听、回答动作并在上方显示会自动消失的语音气泡；标准回答只保留跑马灯、输入框和聊天窗口","AI 商店内置 171 个本地模型条目，按用途分类、可搜索、可看好处 / 坏处 / 内存与占用空间，已验证 18 个可一键部署；支持在设置里自定义安装位置","设置新增「测试版」入口：正式版检查更新照旧；测试版只在主动点入口时检查，有测试版才显示安装按钮，没有就提示当前没有测试版，不会主动提醒","修复语音输入：首次使用会先申请麦克风权限；未配置语音转文字接口时优先使用系统语音识别，说完自动发送；不可用时明确提示去设置里配置转写接口","Windows 安装版 Setup（x64）、Android APK（versionCode 62）与 Linux AppImage / deb / tar.gz 同步 2.7.0"]}
+{
+  "version": "2.8.0",
+  "latest": "2.8.0",
+  "notes": "AG 启动台 2.8.0 正式版：① 工作模式真正能操作电脑——新增 computer 执行层（截屏/鼠标/键盘/窗口/启动程序）与工具执行循环，AI 自己决定看屏、移动、点击、输入，并可用彩色光标展示动作。② 操作分三种：静默执行、授权后代替键鼠、虚拟桌面；控制类动作在输入框位置弹出授权面板（蓝色同意/浅色拒绝，Ctrl+Enter 同意、Ctrl+Backspace 拒绝），可随时暂停/继续 AI。③ 上下文压缩：上下文接近上限时自动把早期对话压成摘要、保留最近原文，聊天与工作模式都生效，可追溯原文。④ MCP 协议探测：配置 mcp.json 后自动发现本地/远程 MCP 服务并接入其工具（mcp__服务__工具）。",
+  "summary": "2.8.0 正式版：工作模式 AI 可真正操作电脑（执行层+工具循环+授权面板+彩色光标+暂停继续）、上下文自动压缩、MCP 工具接入。",
+  "pubDate": "2026-12-26",
+  "published": "2026-12-26",
+  "windows": "https://aka.doubaocdn.com/s/OyLdKU236Z",
+  "setup": "https://aka.doubaocdn.com/s/OyLdKU236Z",
+  "url": "https://aka.doubaocdn.com/s/OyLdKU236Z",
+  "android": "https://aka.doubaocdn.com/s/TVUw66KO4G",
+  "apk": "https://aka.doubaocdn.com/s/TVUw66KO4G",
+  "linux": "https://aka.doubaocdn.com/s/ENI0pY4jF6",
+  "appimage": "https://aka.doubaocdn.com/s/ENI0pY4jF6",
+  "linuxDeb": "https://aka.doubaocdn.com/s/VvCDuZS1Hj",
+  "linuxTar": "https://aka.doubaocdn.com/s/7ED6DOTPiQ",
+  "server": "",
+  "serverVersion": "",
+  "force": false,
+  "downloads": {
+    "windowsSetup": "https://aka.doubaocdn.com/s/OyLdKU236Z",
+    "setup": "https://aka.doubaocdn.com/s/OyLdKU236Z",
+    "windows": "https://aka.doubaocdn.com/s/OyLdKU236Z",
+    "android": "https://aka.doubaocdn.com/s/TVUw66KO4G",
+    "apk": "https://aka.doubaocdn.com/s/TVUw66KO4G",
+    "linux_appimage": "https://aka.doubaocdn.com/s/ENI0pY4jF6",
+    "linux": "https://aka.doubaocdn.com/s/ENI0pY4jF6",
+    "linux_deb": "https://aka.doubaocdn.com/s/VvCDuZS1Hj",
+    "linux_tar": "https://aka.doubaocdn.com/s/7ED6DOTPiQ"
+  },
+  "sha256": {
+    "setup": "2290942d25f97bd6830bdcc5ac03b01a6e3e1b810034286024d2869eefaef15b",
+    "windows": "2290942d25f97bd6830bdcc5ac03b01a6e3e1b810034286024d2869eefaef15b",
+    "apk": "63388667f49f09c4799688349720132a46e7ed86f67654eb42d4d71548e84454",
+    "android": "63388667f49f09c4799688349720132a46e7ed86f67654eb42d4d71548e84454",
+    "appimage": "16b6d79210742049fccc71fa7d16b286dd0e504bcf051a9ce8ca8ae0676be73e",
+    "linux_appimage": "16b6d79210742049fccc71fa7d16b286dd0e504bcf051a9ce8ca8ae0676be73e",
+    "deb": "37a8d45ad7b13114109a1a26eb11e144e8ec97a0c0001e17d8471a89f9161fdd",
+    "linux_deb": "37a8d45ad7b13114109a1a26eb11e144e8ec97a0c0001e17d8471a89f9161fdd",
+    "tar": "77dac6a1330ba66d79408028fd23778993a2400f9aef9592c58d6cf023d7977e",
+    "linux_tar": "77dac6a1330ba66d79408028fd23778993a2400f9aef9592c58d6cf023d7977e"
+  },
+  "sizes": {
+    "setup": 84036445,
+    "windows": 84036445,
+    "android": 6081595,
+    "apk": 6081595,
+    "appimage": 113418911,
+    "linux": 113418911,
+    "deb": 78546374,
+    "tar": 106940418
+  },
+  "points": [
+    "工作模式 AI 真正操作电脑：computer 执行层提供截屏、鼠标、键盘、窗口枚举、启动程序",
+    "工具执行循环：最多 12 轮决策，单工具 25 秒超时，可中断、可暂停/继续，拒绝动作写回模型换思路",
+    "三种操作形态：静默执行、授权后代替键鼠、虚拟桌面；控制类动作在输入框位置弹授权面板（蓝色同意/浅色拒绝，Ctrl+Enter 同意、Ctrl+Backspace 拒绝）",
+    "AI 彩色光标：圆润蓝色球体、与系统箭头等大，动作带标签，点击有脉冲反馈",
+    "上下文压缩：超过上限 72% 自动压缩早期对话为摘要、保留最近 8 条原文，增量压缩不重复压，聊天与工作模式都生效",
+    "MCP 协议探测：mcp.json 配置本地/远程服务自动发现并接入，工具名 mcp__服务__工具",
+    "Windows 安装版 Setup（x64）、Android APK（versionCode 66）与 Linux AppImage / deb / tar.gz 同步 2.8.0"
+  ]
+}
