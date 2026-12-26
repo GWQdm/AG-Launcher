@@ -1,1 +1,61 @@
-{"version":"2.7.3-beta","latest":"2.7.3-beta","channel":"beta","beta":true,"notes":"AG 启动台 2.7.3-beta 测试版：本次只改 PC 端「当前对话没有任何消息」时的那一屏，按参考图重排。① 侧栏顶部新增「AG 启动台 + GWQ」品牌行，下面是整行「＋ 新会话」按钮。② 主区域去掉原来的大图标与两行标题，改成一行「logo + 今天想做什么？+ 版本徽标 2.7.3-beta」加一行灰色说明。③ 输入框上方一排选择器（对话/工作、模型、算力、联网）居中贴在上方，输入区变成大圆角卡片：浅描边、轻投影。④ 卡片内附件挪到左下角，麦克风与发送在右下；发送按钮空输入时浅蓝、输入内容后变成实心蓝。⑤ 推荐问题从标题下方移到卡片下方，改成一排可点的胶囊。⑥ 整块纵向居中，上下留白约 4:6；旧版布局与其它页面不受影响。Windows 只提供安装版 Setup，Android versionCode 65，Linux 三格式同步。","summary":"2.7.3-beta：PC 空对话界面按参考图重排——侧栏品牌行 + 新会话按钮、标题行带版本徽标、居中选择器、大圆角输入卡片、推荐问题改成卡片下方胶囊、发送按钮空输入浅蓝有内容实心蓝。","pubDate":"2026-12-26","published":"2026-12-26","windows":"https://aka.doubaocdn.com/s/mZUMDFEDpc","setup":"https://aka.doubaocdn.com/s/mZUMDFEDpc","url":"https://aka.doubaocdn.com/s/mZUMDFEDpc","android":"https://aka.doubaocdn.com/s/O3UxfHhf1t","apk":"https://aka.doubaocdn.com/s/O3UxfHhf1t","linux":"https://aka.doubaocdn.com/s/5yLIGdrMbh","appimage":"https://aka.doubaocdn.com/s/5yLIGdrMbh","linuxDeb":"https://aka.doubaocdn.com/s/pUBaXkPXI0","linuxTar":"https://aka.doubaocdn.com/s/vtUTO2dWW5","server":"","serverVersion":"","force":false,"downloads":{"windowsSetup":"https://aka.doubaocdn.com/s/mZUMDFEDpc","setup":"https://aka.doubaocdn.com/s/mZUMDFEDpc","windows":"https://aka.doubaocdn.com/s/mZUMDFEDpc","android":"https://aka.doubaocdn.com/s/O3UxfHhf1t","apk":"https://aka.doubaocdn.com/s/O3UxfHhf1t","linux_appimage":"https://aka.doubaocdn.com/s/5yLIGdrMbh","linux":"https://aka.doubaocdn.com/s/5yLIGdrMbh","linux_deb":"https://aka.doubaocdn.com/s/pUBaXkPXI0","linux_tar":"https://aka.doubaocdn.com/s/vtUTO2dWW5"},"sha256":{"setup":"918550a11045070ca57712c0469723f52c62655e8df0b801e06a57e21ea18110","windows":"918550a11045070ca57712c0469723f52c62655e8df0b801e06a57e21ea18110","apk":"52000abcfa0e5fedf9622c45c43011a1714eee928c74646d67c5b541b6666bf7","android":"52000abcfa0e5fedf9622c45c43011a1714eee928c74646d67c5b541b6666bf7","appimage":"1d6f7379630941cf792e71010263fa2694325bd8629f24846d9b3f988604fa3c","linux_appimage":"1d6f7379630941cf792e71010263fa2694325bd8629f24846d9b3f988604fa3c","deb":"80757c042e55712ca07e31e7de08def52f05f9e64f758f05b19e6e127bd31c5c","linux_deb":"80757c042e55712ca07e31e7de08def52f05f9e64f758f05b19e6e127bd31c5c","tar":"44671cb6cf549700779cf9a1a3d74cf710eb7a1e4014985a0408bbf481eb7171","linux_tar":"44671cb6cf549700779cf9a1a3d74cf710eb7a1e4014985a0408bbf481eb7171","linux":"1d6f7379630941cf792e71010263fa2694325bd8629f24846d9b3f988604fa3c"},"sizes":{"setup":83996880,"windows":83996880,"android":6072048,"apk":6072048,"appimage":113402694,"linux":113402694,"deb":78626896,"tar":91226627,"linux_appimage":113402694,"linux_deb":78626896,"linux_tar":91226627},"points":["侧栏新增品牌行与整行「＋ 新会话」按钮，位置与参考图一致","空状态标题改成一行：logo + 今天想做什么？+ 2.7.3-beta 徽标，下面一行灰色说明","输入框上方一排选择器居中，输入区做成大圆角卡片（浅描边 + 轻投影）","附件移到卡片左下，麦克风与发送在右下；发送按钮空输入浅蓝、有内容实心蓝","推荐问题移到卡片下方，变成一排可点的胶囊","整块纵向居中，上下留白约 4:6；旧版布局不受影响","Windows 安装版 Setup（x64）· Android APK versionCode 65 · Linux AppImage / deb / tar.gz"]}
+{
+  "version": "2.8.6-beta",
+  "latest": "2.8.6-beta",
+  "channel": "beta",
+  "beta": true,
+  "notes": "AG 启动台 2.8.6-beta 测试版：① 继续修「AI 只输出代码不动手」——新增对所有花括号 JSON 片段的兜底扫描，裸 JSON、tool_code 围栏、中文括号写法都能被识别成真正的工具调用；同时工作模式缺端点时不再退回普通聊天（避免只吐代码），直接说明需要配置。② 代码块改为专属展示器：默认展开、点标题可折叠，折叠后只留语言与行数，右侧一键复制，复制不会触发折叠。",
+  "summary": "2.8.6-beta：加强工具调用识别（裸 JSON/花括号扫描）、工作模式缺端点不再退回聊天；代码块改为可折叠+一键复制的专属展示器。",
+  "pubDate": "2026-12-26",
+  "published": "2026-12-26",
+  "windows": "https://aka.doubaocdn.com/s/oqlYVCMc3S",
+  "setup": "https://aka.doubaocdn.com/s/oqlYVCMc3S",
+  "url": "https://aka.doubaocdn.com/s/oqlYVCMc3S",
+  "android": "https://aka.doubaocdn.com/s/P6L12UCRL0",
+  "apk": "https://aka.doubaocdn.com/s/P6L12UCRL0",
+  "linux": "https://aka.doubaocdn.com/s/2iQlPCodKm",
+  "appimage": "https://aka.doubaocdn.com/s/2iQlPCodKm",
+  "linuxDeb": "https://aka.doubaocdn.com/s/VuV8qxuUvU",
+  "linuxTar": "https://aka.doubaocdn.com/s/th01LVUve5",
+  "server": "",
+  "serverVersion": "",
+  "force": false,
+  "downloads": {
+    "windowsSetup": "https://aka.doubaocdn.com/s/oqlYVCMc3S",
+    "setup": "https://aka.doubaocdn.com/s/oqlYVCMc3S",
+    "windows": "https://aka.doubaocdn.com/s/oqlYVCMc3S",
+    "android": "https://aka.doubaocdn.com/s/P6L12UCRL0",
+    "apk": "https://aka.doubaocdn.com/s/P6L12UCRL0",
+    "linux_appimage": "https://aka.doubaocdn.com/s/2iQlPCodKm",
+    "linux": "https://aka.doubaocdn.com/s/2iQlPCodKm",
+    "linux_deb": "https://aka.doubaocdn.com/s/VuV8qxuUvU",
+    "linux_tar": "https://aka.doubaocdn.com/s/th01LVUve5"
+  },
+  "sha256": {
+    "setup": "c3e7dbd9af4294444b466ac2fb4e0603dd0979f964009a907eafc3a6700e8e61",
+    "windows": "c3e7dbd9af4294444b466ac2fb4e0603dd0979f964009a907eafc3a6700e8e61",
+    "apk": "0301d5e7ed3206a192104a8a3d38d85b611cc80e600d25ae72600f2d4e92a2f5",
+    "android": "0301d5e7ed3206a192104a8a3d38d85b611cc80e600d25ae72600f2d4e92a2f5",
+    "appimage": "a3b2a3a7306933a5fc46923df8b2b1334b9b84ebeb877036fd10ae687f0bdbf4",
+    "linux_appimage": "a3b2a3a7306933a5fc46923df8b2b1334b9b84ebeb877036fd10ae687f0bdbf4",
+    "deb": "84dbf2e11ada7a3ed25e04f4eef0cf05faaffb4ba32ffcff07ea264813137a74",
+    "linux_deb": "84dbf2e11ada7a3ed25e04f4eef0cf05faaffb4ba32ffcff07ea264813137a74",
+    "tar": "c1143f32b5334f80d0268531a6708088ad66c411fc6a88407ed630ca0b55bfe4",
+    "linux_tar": "c1143f32b5334f80d0268531a6708088ad66c411fc6a88407ed630ca0b55bfe4"
+  },
+  "sizes": {
+    "setup": 84032823,
+    "windows": 84032823,
+    "android": 6083407,
+    "apk": 6083407,
+    "appimage": 113431074,
+    "linux": 113431074,
+    "deb": 78478488,
+    "tar": 86910777
+  },
+  "points": [
+    "花括号 JSON 兜底扫描：裸 JSON、tool_code 围栏、中文括号写法都能识别为工具调用",
+    "工作模式缺端点时不再退回普通聊天，避免只吐代码却说不动手",
+    "代码块专属展示器：默认展开、可折叠、折叠只留语言与行数、一键复制不触发折叠",
+    "Windows Setup / Android APK（versionCode 71）/ Linux 三格式同步 2.8.6-beta"
+  ]
+}
