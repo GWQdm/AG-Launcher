@@ -1,9 +1,9 @@
-name: Publish AG Launcher version manifest
+name: Publish AG Launcher 3.0.1 Beta manifest and page
 
 on:
   push:
     paths:
-      - '.deploy/version-3.0.0'
+      - '.deploy/version-3.0.1-beta'
   workflow_dispatch:
 
 permissions:
@@ -15,18 +15,20 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Fetch 3.0.0 manifest and page
+      - name: Fetch 3.0.1 beta manifest and page
         run: |
-          curl -fsSL 'https://aka.doubaocdn.com/s/sL0YBU4qDn' -o version.json
-          curl -fsSL 'https://aka.doubaocdn.com/s/qL7XIbvNys' -o index.html
-          python3 -c "import json;d=json.load(open('version.json'));assert d['version']=='3.0.0';assert d['channel']=='stable';assert d['sizes']['apk']>6000000"
-          grep -q '3.0.0' index.html
+          curl -fsSL 'https://aka.doubaocdn.com/s/YEoKWMc6da' -o version-beta.json
+          curl -fsSL 'https://aka.doubaocdn.com/s/4J4xi2ad5y' -o index.html
+          curl -fsSL 'https://aka.doubaocdn.com/s/V3qdhWbRbH' -o SHA256SUMS.txt
+          python3 -c "import json;d=json.load(open('version-beta.json'));assert d['version']=='3.0.1-beta';assert d['channel']=='beta';assert d['sizes']['apk']>6000000"
+          grep -q '3.0.1 Beta' index.html
           grep -q '深海蓝' index.html
+          ! grep -q '给自己添一条大肥鱼' index.html
       - name: Commit manifest and page
         run: |
           git config user.name 'GWQdm'
           git config user.email 'GWQdm@users.noreply.github.com'
-          git add version.json index.html
+          git add version-beta.json index.html SHA256SUMS.txt
           if git diff --cached --quiet; then echo 'no change'; exit 0; fi
-          git commit -m 'Publish AG Launcher 3.0.0 stable manifest and page'
+          git commit -m 'Publish AG Launcher 3.0.1 beta manifest, page and checksums'
           git push
