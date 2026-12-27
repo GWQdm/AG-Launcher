@@ -1,0 +1,70 @@
+name: Release AG Launcher 2.9.5
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/release-2.9.5.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download artifacts from staging CDN
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          curl -fL --retry 5 --retry-delay 3 -o out/AGLauncher-2.9.5-Setup-x64.exe https://aka.doubaocdn.com/s/fUxKBhF3iQ
+          curl -fL --retry 5 --retry-delay 3 -o out/AGLauncher-2.9.5.apk https://aka.doubaocdn.com/s/lQGsbMsqVK
+          curl -fL --retry 5 --retry-delay 3 -o out/AGLauncher-2.9.5-x86_64.AppImage https://aka.doubaocdn.com/s/5OMMUWiDtO
+          curl -fL --retry 5 --retry-delay 3 -o out/AGLauncher-2.9.5-amd64.deb https://aka.doubaocdn.com/s/lAZyICq5R0
+          curl -fL --retry 5 --retry-delay 3 -o out/AGLauncher-2.9.5-x64.tar.gz https://aka.doubaocdn.com/s/L395guIHJ9
+
+      - name: Verify SHA256
+        run: |
+          set -euo pipefail
+          cd out
+          cat > SHA256SUMS.txt <<'EOF'
+          19750c7e062be216b8a562d3664e77bb29d442d8cbcc2999fb5ea9647da65952  AGLauncher-2.9.5-Setup-x64.exe
+          3ccc9887f82457288e8af95e06bc4097ef4b0dd5ae30cdf803c87a8036bc607b  AGLauncher-2.9.5.apk
+          6d676157ccb22cfc929806ae3306a93b55fbf2d1df5c2770fc79d4711a3fbeab  AGLauncher-2.9.5-x86_64.AppImage
+          ee06ed74e7a68abe9fac029561b6238ca34bd9e982715d92a310bb39bbc9ba3d  AGLauncher-2.9.5-amd64.deb
+          aad376e14d27a2af89b5172b68669b677524d5f13bd85264dc2a44f6dbfa044a  AGLauncher-2.9.5-x64.tar.gz
+          EOF
+          sha256sum -c SHA256SUMS.txt
+
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cat > release-notes.md <<'EOF'
+          # AG启动台 2.9.5 正式版
+
+          本次修复公网访问在 Cloudflare 快速隧道持续 429 时「只报错、连不上」的问题。
+
+          ## 修复内容
+          - Cloudflare 快速隧道 429 立即停止申请新隧道，不再无限重试。
+          - 新增 Serveo SSH 免配置备用通道，429 时自动切换，Windows 使用系统自带 OpenSSH。
+          - 修复 429 日志识别与重连计数被重置的问题。
+          - 公网穿透开启后，下次启动自动恢复。
+
+          ## 真机验证
+          在 Windows 电脑 D:\\AG启动台 安装 2.9.5 后实测：429 后自动切 Serveo，约 3 秒拿到 https 地址；公网访问 /ag-ping 返回 200 {"ok":true}。
+
+          ## 说明
+          Serveo 免费地址断线重连后会变化；需要固定地址请使用 Cloudflare 命名隧道、ngrok 或 frp。
+          EOF
+          gh release create v2.9.5 \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "AG启动台 2.9.5 正式版" \
+            --notes-file release-notes.md \
+            out/AGLauncher-2.9.5-Setup-x64.exe \
+            out/AGLauncher-2.9.5.apk \
+            out/AGLauncher-2.9.5-x86_64.AppImage \
+            out/AGLauncher-2.9.5-amd64.deb \
+            out/AGLauncher-2.9.5-x64.tar.gz \
+            out/SHA256SUMS.txt
