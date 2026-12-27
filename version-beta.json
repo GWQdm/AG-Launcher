@@ -1,99 +1,107 @@
 {
-  "version": "3.0.1-beta",
-  "latest": "3.0.1-beta",
-  "notes": "AG 启动台 3.0.1 Beta：大肥鱼换成用户截图里的超 Q 版深海蓝鲸鱼女仆，二头身比例，深蓝长发与蓝白女仆裙，待机 / 思考 / 执行 / 等待授权 / 完成 / 出错六种状态同批更新，发丝与裙边的白底已清理。设置 → 大肥鱼桌宠新增「行为与频率」：性格可选安静 / 标准 / 活泼，动作次数可选少 / 标准 / 多，执行频率可选低 / 中 / 高，默认标准性格、标准动作、中频执行。没有指令、没有任务且距上次操作超过 90 秒时，会按执行频率随机读取一次桌面截图并主动说一句自然的话；默认不读屏幕，必须先到设置 → 系统权限打开「屏幕读取」。彩色跑马灯改为沿整个屏幕四边流动，不再围着人物转，可选关闭 / 任务时 / 常亮，设置页可预览 5 秒。手机端可调角色 60%–140%、气泡大小、性格与动作次数；开启桌面悬浮窗先申请「显示在其他应用上层」，授权后由前台服务常驻，可拖动、暂停、关闭。官网改为以 AG 启动台为中心，首屏直接说明能力与最新下载，大肥鱼只作为其中一项功能。Windows Setup（x64）、Android APK（versionCode 3001）、Linux AppImage / deb / tar.gz 同步 3.0.1 Beta 测试版。",
-  "summary": "3.0.1 Beta：大肥鱼换成超 Q 版深海蓝鲸鱼女仆；新增安静/标准/活泼、动作少/标准/多、执行低/中/高，无指令时按频率随机看桌面并主动说话；彩色跑马灯沿屏幕四边；手机角色 60%–140% 可调，Android 浮窗先授权后常驻；官网以 AG 启动台为中心。",
+  "version": "3.0.2-beta",
+  "latest": "3.0.2-beta",
+  "notes": "AG 启动台 3.0.2 Beta：模型库按新的本地 AI 清单重做，176 条整理条目中 139 条 Ollama / GGUF 推理模型可一键部署，37 条图像、视频、语音、翻译、文档与工具只做索引，不再显示「可部署」。删掉 qwen3.5 / 3.6 / 3.8 / qwen4 / gemma4 等未发布版本和重复量化；补齐 Stable Diffusion 3.5 Medium/Large、HunyuanDiT、HunyuanVideo、LTX-Video、ChatTTS、CosyVoice、NLLB-200 600M/1.3B、vLLM、LM Studio、Jan、Open WebUI、ComfyUI、DeepSeek-Coder 6.7B、CodeLlama 13B/34B、StarCoder2 3B/7B/15B 等。模型卡和详情页新增「为什么以前标了可部署、装到一半还是失败」说明：非 Ollama 权重无法接入运行、注册表无此 tag、磁盘不足、内存显存 OOM、网络或代理中断、Ollama 版本旧或端口占用、架构量化不支持、扩散与音频权重需要 ComfyUI / PyTorch / CUDA、vLLM/Open WebUI/LM Studio/Jan 是服务层或前端不是模型文件。本地模型页只列 139 个可部署条目，默认推荐顺序改为 Qwen3 → Qwen2.5 → DeepSeek → Llama → Gemma → Mistral → Phi。修复本地模型 API 窗口版本号固定显示旧版的问题，改为读取实际版本并显示 3.0.2 Beta。3.0.1 的大肥鱼桌宠、性格 / 动作次数 / 执行频率、屏幕四边跑马灯、手机端角色大小与 Android 悬浮窗授权常驻全部保留。Windows Setup（x64）、Android APK（versionCode 3002）、Linux AppImage / deb / tar.gz 同步 3.0.2 Beta 测试版。",
+  "summary": "3.0.2 Beta：模型库重做为 176 条 / 139 条可一键部署 / 37 条仅索引，只保留 Ollama / GGUF 一类可部署；补齐 SD3.5、HunyuanDiT、HunyuanVideo、LTX-Video、ChatTTS、CosyVoice、NLLB、vLLM、LM Studio、Jan、Open WebUI、ComfyUI 等；写明部署失败原因；API 窗口版本号修复。",
   "pubDate": "2026-12-27",
   "published": "2026-12-27",
-  "windows": "https://aka.doubaocdn.com/s/rJ8A7HhUwg",
-  "setup": "https://aka.doubaocdn.com/s/rJ8A7HhUwg",
-  "url": "https://aka.doubaocdn.com/s/rJ8A7HhUwg",
-  "android": "https://aka.doubaocdn.com/s/qNkVWcGQJJ",
-  "apk": "https://aka.doubaocdn.com/s/qNkVWcGQJJ",
-  "linux": "https://aka.doubaocdn.com/s/bgYRM0WdgR",
-  "appimage": "https://aka.doubaocdn.com/s/bgYRM0WdgR",
-  "linuxDeb": "https://aka.doubaocdn.com/s/kUW2WmRAEQ",
-  "linuxTar": "https://aka.doubaocdn.com/s/y2n6VPVUMM",
+  "windows": "https://aka.doubaocdn.com/s/ikYVusIHgF",
+  "setup": "https://aka.doubaocdn.com/s/ikYVusIHgF",
+  "url": "https://aka.doubaocdn.com/s/ikYVusIHgF",
+  "android": "https://aka.doubaocdn.com/s/Sj2MixlV4R",
+  "apk": "https://aka.doubaocdn.com/s/Sj2MixlV4R",
+  "linux": "https://aka.doubaocdn.com/s/mqOuY8Ufp7",
+  "appimage": "https://aka.doubaocdn.com/s/mqOuY8Ufp7",
+  "linuxDeb": "https://aka.doubaocdn.com/s/f3smJBrm8Z",
+  "linuxTar": "https://aka.doubaocdn.com/s/BY6patBo5L",
   "server": "",
   "serverVersion": "",
   "force": false,
   "channel": "beta",
   "beta": true,
   "downloads": {
-    "windowsSetup": "https://aka.doubaocdn.com/s/rJ8A7HhUwg",
-    "setup": "https://aka.doubaocdn.com/s/rJ8A7HhUwg",
-    "windows": "https://aka.doubaocdn.com/s/rJ8A7HhUwg",
-    "android": "https://aka.doubaocdn.com/s/qNkVWcGQJJ",
-    "apk": "https://aka.doubaocdn.com/s/qNkVWcGQJJ",
-    "linux_appimage": "https://aka.doubaocdn.com/s/bgYRM0WdgR",
-    "linux": "https://aka.doubaocdn.com/s/bgYRM0WdgR",
-    "linux_deb": "https://aka.doubaocdn.com/s/kUW2WmRAEQ",
-    "linux_tar": "https://aka.doubaocdn.com/s/y2n6VPVUMM",
-    "sha256sums": "https://aka.doubaocdn.com/s/5TJC5C8VgF"
+    "windowsSetup": "https://aka.doubaocdn.com/s/ikYVusIHgF",
+    "setup": "https://aka.doubaocdn.com/s/ikYVusIHgF",
+    "windows": "https://aka.doubaocdn.com/s/ikYVusIHgF",
+    "android": "https://aka.doubaocdn.com/s/Sj2MixlV4R",
+    "apk": "https://aka.doubaocdn.com/s/Sj2MixlV4R",
+    "linux_appimage": "https://aka.doubaocdn.com/s/mqOuY8Ufp7",
+    "linux": "https://aka.doubaocdn.com/s/mqOuY8Ufp7",
+    "linux_deb": "https://aka.doubaocdn.com/s/f3smJBrm8Z",
+    "linux_tar": "https://aka.doubaocdn.com/s/BY6patBo5L",
+    "sha256sums": "https://aka.doubaocdn.com/s/N0VFjSKX7K",
+    "notes": "https://aka.doubaocdn.com/s/q00QRCCgDK"
   },
   "sha256": {
-    "setup": "5e8ea443ba68e0efd1183a5fc00e4de9d781438d4f53dbc85af51fb22019c164",
-    "windows": "5e8ea443ba68e0efd1183a5fc00e4de9d781438d4f53dbc85af51fb22019c164",
-    "apk": "b1d3d4e6c2c6209bbb5df94e45acddcfa9ebf6f877bd437f2381b9845b7ab8ab",
-    "android": "b1d3d4e6c2c6209bbb5df94e45acddcfa9ebf6f877bd437f2381b9845b7ab8ab",
-    "appimage": "1a6f12b345abfe2806a5db6e7a3a483b2aa369598c2bc90da92e89fa4443f46f",
-    "linux_appimage": "1a6f12b345abfe2806a5db6e7a3a483b2aa369598c2bc90da92e89fa4443f46f",
-    "deb": "68d89db44821072e952d11c0593d20b7f2d40758c8462df7fa77d0a31960cef9",
-    "linux_deb": "68d89db44821072e952d11c0593d20b7f2d40758c8462df7fa77d0a31960cef9",
-    "tar": "6f11e59e34e452a271a2dc96c6cdcab28788daa691b903a25d4e5b10ff4d957f",
-    "linux_tar": "6f11e59e34e452a271a2dc96c6cdcab28788daa691b903a25d4e5b10ff4d957f"
+    "setup": "b7fd4af8d9821c00e3f4210114e77f3025ae0ccda81f48f0086452ca51e9f366",
+    "windows": "b7fd4af8d9821c00e3f4210114e77f3025ae0ccda81f48f0086452ca51e9f366",
+    "apk": "3d320a9dc737d56e9950c4def3e392370f99424c92f8d355fac990a01777a4d2",
+    "android": "3d320a9dc737d56e9950c4def3e392370f99424c92f8d355fac990a01777a4d2",
+    "appimage": "0bbba16e9758c5ae04d770755d30145b6bec04cfe4ff6092cf47ab73b58e19af",
+    "linux_appimage": "0bbba16e9758c5ae04d770755d30145b6bec04cfe4ff6092cf47ab73b58e19af",
+    "deb": "a44cf8ca51eb9b30630f5a63a1379732c051349b2c243bfd78f7651f7bcabe01",
+    "linux_deb": "a44cf8ca51eb9b30630f5a63a1379732c051349b2c243bfd78f7651f7bcabe01",
+    "tar": "6064254f528eea86ebeb6abe8b5df96a0ca09ae0f1d00f960907885fbe463cb9",
+    "linux_tar": "6064254f528eea86ebeb6abe8b5df96a0ca09ae0f1d00f960907885fbe463cb9"
   },
   "sizes": {
-    "setup": 84881340,
-    "windows": 84881340,
-    "apk": 6959145,
-    "android": 6959145,
-    "appimage": 114312618,
-    "linux_appimage": 114312618,
-    "deb": 79049342,
-    "linux_deb": 79049342,
-    "tar": 107827899,
-    "linux_tar": 107827899
+    "setup": 84960819,
+    "windows": 84960819,
+    "apk": 6957164,
+    "android": 6957164,
+    "appimage": 114312633,
+    "linux_appimage": 114312633,
+    "deb": 79057194,
+    "linux_deb": 79057194,
+    "tar": 91920971,
+    "linux_tar": 91920971
   },
   "points": [
-    "大肥鱼形象换成超 Q 版深海蓝鲸鱼女仆：二头身比例、深海军蓝长发、蓝白女仆裙，待机 / 思考 / 执行 / 等待授权 / 完成 / 出错六种状态全部同批更新",
-    "形象素材清理发丝、裙边与蕾丝周围的白底与白边，深色和浅色桌面上都不再出现白色长条",
-    "新增「行为与频率」：性格安静 / 标准 / 活泼，动作次数少 / 标准 / 多，执行频率低 / 中 / 高；默认标准性格、标准动作、中频执行",
-    "主动观察：没有指令、没有任务且距上次操作超过 90 秒时，按执行频率随机读取一次桌面截图，主动说一句自然的话；默认不读屏幕，需先授权屏幕读取",
-    "屏幕读取未授权时点「立即测试」会提示去设置 → 系统权限打开「屏幕读取」，不会偷偷截图",
-    "彩色跑马灯改为沿整个屏幕四边流动，不围着人物转；可选关闭 / 任务时 / 常亮，设置页可预览 5 秒",
-    "手机端可调角色 60%–140%、气泡大小、性格与动作次数；页面内角色跟着聊天状态切换",
-    "Android 桌面悬浮窗先申请「显示在其他应用上层」，授权后由前台服务常驻，可拖动、暂停、关闭和点回应用",
-    "官网改为以 AG 启动台为中心：首屏直接说明本地能力与最新下载，大肥鱼作为其中一项功能；状态标记统一显示「未更新」",
-    "Windows Setup、Android APK（versionCode 3001）、Linux AppImage / deb / tar.gz 同步 3.0.1 Beta 测试版"
+    "模型库按新的本地 AI 清单重做：176 条整理条目，分通用对话、代码、视觉、向量、文档解析、图像、视频、语音、翻译、工具十组",
+    "只有 Ollama / GGUF 推理模型一类可以一键部署，共 139 条；图像、视频、语音、翻译、文档与运行工具共 37 条只做索引，不再显示「可部署」按钮",
+    "补齐 Stable Diffusion 3.5 Medium/Large、HunyuanDiT、HunyuanVideo、LTX-Video、ChatTTS、CosyVoice、NLLB-200 600M/1.3B、vLLM、LM Studio、Jan、Open WebUI、ComfyUI、DeepSeek-Coder 6.7B、CodeLlama 13B/34B、StarCoder2 3B/7B/15B",
+    "删掉 qwen3.5 / qwen3.6 / qwen3.8 / qwen4 / gemma4 等未发布或未核实条目，清理重复量化版本",
+    "模型库首屏直接显示条目数、可部署数和仅索引数，新增「只有一类能一键部署」说明卡与可展开的 8 条失败原因",
+    "修正「为什么以前标了可部署、装到一半还是失败」：非 Ollama 权重无法接入运行、注册表无此 tag、磁盘不足、内存显存 OOM、网络中断、Ollama 版本旧或端口占用、架构量化不支持、扩散与音频需要 ComfyUI / PyTorch / CUDA、服务层工具不是模型文件",
+    "本地模型页只列 139 个可部署条目，默认推荐排序改为 Qwen3 → Qwen2.5 → DeepSeek → Llama → Gemma → Mistral → Phi",
+    "修复本地模型 API 窗口版本号固定显示旧版的问题，改为读取 package.json 实际版本并显示 3.0.2 Beta",
+    "3.0.1 的深海蓝大肥鱼、性格安静/标准/活泼、动作少/标准/多、执行频率低/中/高、屏幕四边彩色跑马灯、手机角色大小与 Android 悬浮窗授权常驻全部保留",
+    "Windows Setup、Android APK（versionCode 3002）、Linux AppImage / deb / tar.gz 同步 3.0.2 Beta 测试版"
   ],
   "date": "2026-12-27",
-  "sha256sums": "https://aka.doubaocdn.com/s/5TJC5C8VgF",
+  "sha256sums": "https://aka.doubaocdn.com/s/N0VFjSKX7K",
   "screenshots": [
+    {
+      "url": "https://aka.doubaocdn.com/s/LvUEaIXoP5",
+      "title": "模型库 · 176 条 / 139 可部署 / 37 仅索引",
+      "desc": "只有 Ollama / GGUF 一类能一键部署，其余条目写明「仅索引」和失败原因。",
+      "version": "3.0.2 Beta"
+    },
     {
       "url": "https://aka.doubaocdn.com/s/pL6ZE1EUmL",
       "title": "桌面端 · 大肥鱼桌宠设置",
       "desc": "性格、动作次数、执行频率、主动看屏幕与屏幕四边跑马灯。",
-      "version": "3.0.1 Beta"
+      "version": "3.0.2 Beta"
     },
     {
       "url": "https://aka.doubaocdn.com/s/by0XWYhq6S",
       "title": "手机端 · 大肥鱼设置",
       "desc": "角色大小、气泡大小、性格与动作次数，悬浮窗先授权后常驻。",
-      "version": "3.0.1 Beta"
+      "version": "3.0.2 Beta"
     },
     {
       "url": "https://aka.doubaocdn.com/s/Ny9WBxeWFS",
       "title": "手机端 · 页面内角色",
       "desc": "聊天页右下角常驻，随聊天状态切换表情与气泡。",
-      "version": "3.0.1 Beta"
+      "version": "3.0.2 Beta"
     },
     {
       "url": "https://aka.doubaocdn.com/s/phrs4VGkgr",
       "title": "大肥鱼 · 六种任务状态",
       "desc": "待机、思考、执行、等待授权、完成、出错，全部跟真实事件切换。",
-      "version": "3.0.1 Beta"
+      "version": "3.0.2 Beta"
     }
   ],
-  "windowsSetup": "https://aka.doubaocdn.com/s/rJ8A7HhUwg"
+  "windowsSetup": "https://aka.doubaocdn.com/s/ikYVusIHgF",
+  "releaseNotes": "https://aka.doubaocdn.com/s/q00QRCCgDK"
 }
