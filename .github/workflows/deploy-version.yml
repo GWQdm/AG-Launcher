@@ -1,9 +1,9 @@
-name: Publish AG Launcher 3.0.1 Beta manifest and page
+name: Publish AG Launcher 3.0.2 Beta manifest and page
 
 on:
   push:
     paths:
-      - '.deploy/version-3.0.1-beta'
+      - '.deploy/version-3.0.2-beta'
   workflow_dispatch:
 
 permissions:
@@ -15,13 +15,14 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Fetch 3.0.1 beta manifest and page
+      - name: Fetch 3.0.2 beta manifest and page
         run: |
-          curl -fsSL 'https://aka.doubaocdn.com/s/YEoKWMc6da' -o version-beta.json
-          curl -fsSL 'https://aka.doubaocdn.com/s/4J4xi2ad5y' -o index.html
-          curl -fsSL 'https://aka.doubaocdn.com/s/V3qdhWbRbH' -o SHA256SUMS.txt
-          python3 -c "import json;d=json.load(open('version-beta.json'));assert d['version']=='3.0.1-beta';assert d['channel']=='beta';assert d['sizes']['apk']>6000000"
-          grep -q '3.0.1 Beta' index.html
+          curl -fsSL 'https://aka.doubaocdn.com/s/w4YI25ZqBq' -o version-beta.json
+          curl -fsSL 'https://aka.doubaocdn.com/s/dCJfUEbcrT' -o index.html
+          curl -fsSL 'https://aka.doubaocdn.com/s/o3VqHkEgey' -o SHA256SUMS.txt
+          python3 -c "import json;d=json.load(open('version-beta.json'));assert d['version']=='3.0.2-beta';assert d['channel']=='beta';assert d['sizes']['apk']>6900000;assert d['sha256']['setup'].startswith('b7fd4af8')"
+          grep -q '3.0.2 Beta' index.html
+          grep -q 'LvUEaIXoP5' index.html
           grep -q '深海蓝' index.html
           ! grep -q '给自己添一条大肥鱼' index.html
       - name: Commit manifest and page
@@ -30,5 +31,5 @@ jobs:
           git config user.email 'GWQdm@users.noreply.github.com'
           git add version-beta.json index.html SHA256SUMS.txt
           if git diff --cached --quiet; then echo 'no change'; exit 0; fi
-          git commit -m 'Publish AG Launcher 3.0.1 beta manifest, page and checksums'
+          git commit -m 'Publish AG Launcher 3.0.2 beta manifest, page and checksums'
           git push
