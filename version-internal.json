@@ -1,0 +1,11 @@
+{
+  "version": "2.9.7",
+  "latest": "2.9.7",
+  "notes": "内测通道当前没有新的内测包。",
+  "summary": "内测通道暂无更新。",
+  "pubDate": "2026-12-27",
+  "published": "2026-12-27",
+  "channel": "internal",
+  "beta": true,
+  "force": false
+}
