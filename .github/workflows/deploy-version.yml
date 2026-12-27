@@ -18,7 +18,7 @@ jobs:
       - name: Fetch 3.0.0 manifest and page
         run: |
           curl -fsSL 'https://aka.doubaocdn.com/s/sL0YBU4qDn' -o version.json
-          curl -fsSL 'https://aka.doubaocdn.com/s/hr36mFUeOR' -o index.html
+          curl -fsSL 'https://aka.doubaocdn.com/s/qL7XIbvNys' -o index.html
           python3 -c "import json;d=json.load(open('version.json'));assert d['version']=='3.0.0';assert d['channel']=='stable';assert d['sizes']['apk']>6000000"
           grep -q '3.0.0' index.html
           grep -q '深海蓝' index.html
