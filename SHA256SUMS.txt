@@ -1,0 +1,5 @@
+5e8ea443ba68e0efd1183a5fc00e4de9d781438d4f53dbc85af51fb22019c164  AG启动台-3.0.1-beta-Setup-x64.exe
+b1d3d4e6c2c6209bbb5df94e45acddcfa9ebf6f877bd437f2381b9845b7ab8ab  AG启动台-3.0.1-beta.apk
+1a6f12b345abfe2806a5db6e7a3a483b2aa369598c2bc90da92e89fa4443f46f  AG启动台-3.0.1-beta-x86_64.AppImage
+68d89db44821072e952d11c0593d20b7f2d40758c8462df7fa77d0a31960cef9  AG启动台-3.0.1-beta-amd64.deb
+6f11e59e34e452a271a2dc96c6cdcab28788daa691b903a25d4e5b10ff4d957f  AG启动台-3.0.1-beta-x64.tar.gz
