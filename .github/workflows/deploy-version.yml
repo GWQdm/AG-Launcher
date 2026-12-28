@@ -1,9 +1,9 @@
-name: Publish AG Launcher 3.1.1 manifest, page, notice and checksums
+name: Publish AG Launcher 3.1.2 manifest, page, notice and checksums
 
 on:
   push:
     paths:
-      - '.deploy/version-3.1.1'
+      - '.deploy/version-3.1.2'
   workflow_dispatch:
 
 permissions:
@@ -16,7 +16,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Fetch 3.1.1 manifest, page, notice and checksums
+      - name: Fetch 3.1.2 manifest, page, notice and checksums
         run: |
           set -e
           fetch() {
@@ -30,21 +30,24 @@ jobs:
             done
             return 1
           }
-          fetch 'https://aka.doubaocdn.com/s/XkL18poO6m?v=311' version.json
-          fetch 'https://aka.doubaocdn.com/s/yVz0sxWsyL?v=311' index.html
-          fetch 'https://aka.doubaocdn.com/s/NojZgW30Ie?v=311' SHA256SUMS.txt
-          fetch 'https://aka.doubaocdn.com/s/mFk34ZGyrr?v=311' notice.dat
-          python3 -c "import json;d=json.load(open('version.json'));assert d['version']=='3.1.1';assert d['latest']=='3.1.1';assert d['channel']=='stable';assert d['sizes']['apk']==6993940;assert d['sha256']['setup'].startswith('b39112fd');assert d['sha256']['apk'].startswith('189e30e4')"
-          grep -q '3.1.1' index.html
-          grep -q '4F78LwfUth' index.html
-          grep -q 'rLU8cbZn6j' index.html
-          grep -q 'OZFAsmtFpG' index.html
-          grep -q 'abSUUh8ZR4' index.html
-          grep -q 'versionCode 3005' index.html
+          fetch 'https://aka.doubaocdn.com/s/1NVw8SVpiC?v=312' version.json
+          fetch 'https://aka.doubaocdn.com/s/KrencAIYfI?v=312' index.html
+          fetch 'https://aka.doubaocdn.com/s/pHMQaI21sx?v=312' SHA256SUMS.txt
+          fetch 'https://aka.doubaocdn.com/s/mFk34ZGyrr?v=312' notice.dat
+          python3 -c "import json;d=json.load(open('version.json'));assert d['version']=='3.1.2';assert d['latest']=='3.1.2';assert d['channel']=='stable';assert d['sizes']['apk']==6994404;assert d['sha256']['setup'].startswith('7a56c959');assert d['sha256']['apk'].startswith('39d66571')"
+          grep -q '3.1.2' index.html
+          grep -q 'Wwlr2DhHgU' index.html
+          grep -q 'pWr5hMndqV' index.html
+          grep -q 'LzoNpsyM4q' index.html
+          grep -q 'OVzGmtICYr' index.html
+          grep -q 'PzGwfa6h0z' index.html
+          grep -q 'SBOAjNeMUt' index.html
+          grep -q '3bud4b9RC2' index.html
+          grep -q 'versionCode 3006' index.html
           grep -q '加密公告' index.html
           grep -q '只做部署' index.html
           grep -q '外部' index.html
-          grep -q 'b39112fd' SHA256SUMS.txt
+          grep -q '7a56c959' SHA256SUMS.txt
           test "$(wc -c < notice.dat)" -gt 6000
           test "$(wc -c < notice.dat)" -lt 9000
           ! grep -q 'free.pirten.com' notice.dat
@@ -55,5 +58,5 @@ jobs:
           git config user.email 'GWQdm@users.noreply.github.com'
           git add version.json index.html SHA256SUMS.txt notice.dat
           if git diff --cached --quiet; then echo 'no change'; exit 0; fi
-          git commit -m 'Publish AG Launcher 3.1.1 manifest, page, encrypted notice and checksums'
+          git commit -m 'Publish AG Launcher 3.1.2 manifest, page, encrypted notice and checksums'
           git push
