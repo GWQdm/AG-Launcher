@@ -1,9 +1,9 @@
-name: Publish AG Launcher 3.0.3 Beta manifest and page
+name: Publish AG Launcher 3.1.0 manifest and page
 
 on:
   push:
     paths:
-      - '.deploy/version-3.0.3-beta'
+      - '.deploy/version-3.1.0'
   workflow_dispatch:
 
 permissions:
@@ -15,23 +15,26 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Fetch 3.0.3 beta manifest and page
+      - name: Fetch 3.1.0 manifest and page
         run: |
-          curl -fsSL 'https://aka.doubaocdn.com/s/cZJechb4nA?v=303' -o version-beta.json
-          curl -fsSL 'https://aka.doubaocdn.com/s/NpneBIVndF?v=304' -o index.html
-          curl -fsSL 'https://aka.doubaocdn.com/s/oXrBSAPlai?v=303' -o SHA256SUMS.txt
-          python3 -c "import json;d=json.load(open('version-beta.json'));assert d['version']=='3.0.3-beta';assert d['channel']=='beta';assert d['sizes']['apk']>6900000;assert d['sha256']['setup'].startswith('ee9334f5')"
-          grep -q '3.0.3 Beta' index.html
-          grep -q 'xXLhJOmVZG' index.html
-          grep -q '三端设备控制' index.html
-          grep -q 'versionCode 3003' index.html
-          grep -q '深海蓝' index.html
-          ! grep -q '给自己添一条大肥鱼' index.html
+          curl -fsSL 'https://aka.doubaocdn.com/s/PkMZl8WDeQ?v=310' -o version.json
+          curl -fsSL 'https://aka.doubaocdn.com/s/ITIVRcU24Q?v=310' -o index.html
+          curl -fsSL 'https://aka.doubaocdn.com/s/qeeiaVZH0D?v=310' -o SHA256SUMS.txt
+          python3 -c "import json;d=json.load(open('version.json'));assert d['version']=='3.1.0';assert d['channel']=='stable';assert d['sizes']['apk']==6992538;assert d['sha256']['setup'].startswith('463a75b4')"
+          grep -q '3.1.0' index.html
+          grep -q 'DKarNhOy3i' index.html
+          grep -q 'Cz9P3L0yHg' index.html
+          grep -q '5OU7ywnedq' index.html
+          grep -q 'D3HHNS3wU7' index.html
+          grep -q 'versionCode 3004' index.html
+          grep -q '加密公告' index.html
+          grep -q '只做部署' index.html
+          grep -q '463a75b4' SHA256SUMS.txt
       - name: Commit manifest and page
         run: |
           git config user.name 'GWQdm'
           git config user.email 'GWQdm@users.noreply.github.com'
-          git add version-beta.json index.html SHA256SUMS.txt
+          git add version.json index.html SHA256SUMS.txt
           if git diff --cached --quiet; then echo 'no change'; exit 0; fi
-          git commit -m 'Publish AG Launcher 3.0.3 beta manifest, page and checksums'
+          git commit -m 'Publish AG Launcher 3.1.0 manifest, page and checksums'
           git push
