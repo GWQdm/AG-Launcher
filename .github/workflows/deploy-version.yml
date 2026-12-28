@@ -31,7 +31,7 @@ jobs:
             return 1
           }
           fetch 'https://aka.doubaocdn.com/s/1NVw8SVpiC?v=312' version.json
-          fetch 'https://aka.doubaocdn.com/s/KrencAIYfI?v=312' index.html
+          fetch 'https://aka.doubaocdn.com/s/h9gwgnz1Ys?v=312' index.html
           fetch 'https://aka.doubaocdn.com/s/pHMQaI21sx?v=312' SHA256SUMS.txt
           fetch 'https://aka.doubaocdn.com/s/mFk34ZGyrr?v=312' notice.dat
           python3 -c "import json;d=json.load(open('version.json'));assert d['version']=='3.1.2';assert d['latest']=='3.1.2';assert d['channel']=='stable';assert d['sizes']['apk']==6994404;assert d['sha256']['setup'].startswith('7a56c959');assert d['sha256']['apk'].startswith('39d66571')"
