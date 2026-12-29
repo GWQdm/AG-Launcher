@@ -46,10 +46,6 @@ jobs:
           for f in index.html version.json version-beta.json version-internal.json SHA256SUMS.txt; do
             if [ -f "$f" ]; then cp "$f" _site/; fi
           done
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
