@@ -1,28 +1,35 @@
-name: Rebuild AG Launcher Pages site
+name: Restore cleaned AG Launcher page
 
 on:
   push:
     paths:
+      - 'index.html'
       - '.deploy/clean-site-labels'
   workflow_dispatch:
 
 permissions:
   contents: write
-  pages: write
 
 jobs:
-  rebuild:
+  restore:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Request Pages build
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Fetch cleaned page
         run: |
           set -e
-          curl -fsS -X POST \
-            -H "Authorization: Bearer $GH_TOKEN" \
-            -H "Accept: application/vnd.github+json" \
-            -H "X-GitHub-Api-Version: 2022-11-28" \
-            "https://api.github.com/repos/${{ github.repository }}/pages/builds" | tee /tmp/pages-build.json
-          grep -q 'queued\|building\|built' /tmp/pages-build.json || true
+          if grep -q 'id="navVer" hidden' index.html; then echo 'already clean'; exit 0; fi
+          curl -fsSL --connect-timeout 12 --max-time 60 --retry 2 --retry-delay 2 'https://aka.doubaocdn.com/s/delbrGyqMs?clean=1' -o index.html.tmp
+          test "$(wc -c < index.html.tmp)" -gt 80000
+          grep -q 'id="navVer" hidden' index.html.tmp
+          grep -q 'id="dlVer" hidden' index.html.tmp
+          ! grep -q '未更新' index.html.tmp
+          mv index.html.tmp index.html
+      - name: Commit page
+        run: |
+          git config user.name 'GWQdm'
+          git config user.email 'GWQdm@users.noreply.github.com'
+          git add index.html
+          if git diff --cached --quiet; then echo 'no change'; else git commit -m 'Restore cleaned AG Launcher page from release source' && git push; fi
