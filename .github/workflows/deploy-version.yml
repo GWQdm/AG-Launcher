@@ -1,9 +1,9 @@
-name: Publish AG Launcher 3.5.0 manifest, page and checksums
+name: Publish AG Launcher 3.6.0 manifest, page and checksums
 
 on:
   push:
     paths:
-      - '.deploy/version-3.5.0'
+      - '.deploy/version-3.6.0'
   workflow_dispatch:
 
 permissions:
@@ -16,7 +16,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Fetch 3.5.0 manifest, page and checksums
+      - name: Fetch 3.6.0 manifest, page and checksums
         run: |
           set -e
           fetch() {
@@ -30,29 +30,27 @@ jobs:
             done
             return 1
           }
-          fetch 'https://aka.doubaocdn.com/s/kJcdCQw0rY?v=350' version.json
-          fetch 'https://aka.doubaocdn.com/s/dO7YEIG9GU?v=350' index.html
-          fetch 'https://aka.doubaocdn.com/s/fl7X2OJD1K?v=350' SHA256SUMS.txt
-          python3 -c "import json;d=json.load(open('version.json'));assert d['version']=='3.5.0';assert d['latest']=='3.5.0';assert d['channel']=='stable';assert d['sizes']['apk']==17232776;assert d['sizes']['setup']==91304951;assert d['sha256']['setup'].startswith('323217dd');assert d['sha256']['apk'].startswith('92d5a521')"
-          grep -q '3.5.0' index.html
-          grep -q '15sU30J40L' index.html
-          grep -q '0rWBBH7yfg' index.html
-          grep -q 'eTIu2gsHyQ' index.html
-          grep -q 'sBs78zmlui' index.html
-          grep -q '9zls96pCdl' index.html
-          grep -q 'F0ZC5oiUfo' index.html
-          grep -q 'GFuKcvLFq8' index.html
-          grep -q 'versionCode 3014' index.html
-          grep -q '记忆模式' index.html
-          grep -q '5 连击' index.html
+          fetch 'https://aka.doubaocdn.com/s/nsk5VYLKjL?v=360' version.json
+          fetch 'https://aka.doubaocdn.com/s/VY5wVlL68P?v=360' index.html
+          fetch 'https://aka.doubaocdn.com/s/qJrz9oUnLF?v=360' SHA256SUMS.txt
+          python3 -c "import json;d=json.load(open('version.json'));assert d['version']=='3.6.0';assert d['latest']=='3.6.0';assert d['channel']=='stable';assert d['sizes']['apk']==17285094;assert d['sizes']['setup']==84976831;assert d['sha256']['setup'].startswith('c85a8765');assert d['sha256']['apk'].startswith('1a33001f')"
+          grep -q '3.6.0' index.html
+          grep -q 'gfE3cFRtvJ' index.html
+          grep -q 'UIzu5Cyg0I' index.html
+          grep -q '6Nj6w0zYtd' index.html
+          grep -q 'lh6Bg2HC7z' index.html
+          grep -q 'VbP2erADFh' index.html
+          grep -q 'DGlaYW9zeY' index.html
+          grep -q 'versionCode 3015' index.html
+          grep -q '修改 AG启动台' index.html
           grep -q '已更新' index.html
-          grep -q '323217dd' SHA256SUMS.txt
-          grep -q '92d5a521' SHA256SUMS.txt
+          grep -q 'c85a8765' SHA256SUMS.txt
+          grep -q '1a33001f' SHA256SUMS.txt
       - name: Commit manifest, page and checksums
         run: |
           git config user.name 'GWQdm'
           git config user.email 'GWQdm@users.noreply.github.com'
           git add version.json index.html SHA256SUMS.txt
           if git diff --cached --quiet; then echo 'no change'; exit 0; fi
-          git commit -m 'Publish AG Launcher 3.5.0 manifest, page and checksums'
+          git commit -m 'Publish AG Launcher 3.6.0 manifest, page and checksums'
           git push
