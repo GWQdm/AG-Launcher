@@ -1,105 +1,148 @@
 {
-  "version": "3.6.0",
-  "latest": "3.6.0",
-  "notes": "AG 启动台 3.6.0 正式版：修复 Windows 安装写入失败，安装前先结束旧进程并检查目录可写、清理旧文件、核心文件落盘后再校验主程序与 app.asar；每次安装强制恢复 AG 启动台紫色星芒专属图标并把开始菜单分类固定为「高效工作」。Windows 11 自带「设置 → 应用 → 安装的应用」省略号菜单新增「修改 / 卸载」，ModifyPath 接入 --maintenance；「修改」改为独立 620×800 的「修改 AG启动台」窗口，不再塞进主界面遮罩，内含一键移动位置、修复安装、重新安装、打开安装目录、清理旧版本残留、卸载 AG启动台 6 项维护。修复正常启动却反复误弹「上次启动异常退出」崩溃窗口：启动只重置运行标记，不再因历史标记弹崩溃窗，仅本次真实未捕获异常或渲染进程异常退出才显示。新增同一 Windows 用户只保留一个 AG 启动台的自动清点：多版本留最高版本，同版本留当前/最新写入的一份，其余结束进程后删除，带约 30 秒重试与退出后补删。Windows Setup（x64）、Android APK（versionCode 3015）、Linux AppImage / deb / tar.gz 同步升级 3.6.0。",
-  "summary": "3.6.0 正式版：Windows 安装写入加固、专属图标与「高效工作」分类恢复、Windows 设置「修改 / 卸载」接入与独立「修改 AG启动台」窗口、启动崩溃误报修复、同用户单安装自动清理；三端同步。",
-  "pubDate": "2027-01-01",
-  "published": "2027-01-01",
-  "date": "2027-01-01",
-  "windows": "https://aka.doubaocdn.com/s/gfE3cFRtvJ",
-  "setup": "https://aka.doubaocdn.com/s/gfE3cFRtvJ",
-  "windowsSetup": "https://aka.doubaocdn.com/s/gfE3cFRtvJ",
-  "url": "https://aka.doubaocdn.com/s/gfE3cFRtvJ",
-  "android": "https://aka.doubaocdn.com/s/UIzu5Cyg0I",
-  "apk": "https://aka.doubaocdn.com/s/UIzu5Cyg0I",
-  "linux": "https://aka.doubaocdn.com/s/6Nj6w0zYtd",
-  "appimage": "https://aka.doubaocdn.com/s/6Nj6w0zYtd",
-  "linuxDeb": "https://aka.doubaocdn.com/s/lh6Bg2HC7z",
-  "linuxTar": "https://aka.doubaocdn.com/s/VbP2erADFh",
+  "version": "3.7.0",
+  "latest": "3.7.0",
+  "notes": "AG 启动台 3.7.0 正式版：外观永久固定为「新版 · 纯色玻璃」，彻底移除旧版外观与切换入口；修复桌面与手机端输入框、消息气泡换行，短消息（如“你好”）单行显示，长消息超过对话框约一半才折行，手机输入框约半屏宽；Agent 应用直接动手：新增剪视频、改图片、媒体信息与文件管理工具，支持裁剪、拼接、变速、压缩、加字幕、配乐、调色、滤镜、中文水印、抽帧、转 GIF、读取 docx/xlsx/pptx/pdf 与压缩解压，聊天附件自动把真实本机路径交给 Agent，Windows 缺失 FFmpeg 时自动下载，首页新增“剪一段视频 / 改一张图片”入口与 Agent 能力卡片；每个模型 / API 使用从网络获取的真实品牌专属头像（DeepSeek、通义千问、Kimi、GLM、文心、OpenAI、Claude、Gemini、Grok、Mistral、豆包、Workbuddy、Ollama、Llama、LM Studio、vLLM、LocalAI），未知服务商显示灰色“?”；功能中心新增 API Key 余额查询与提醒/预警/停用阈值、低余额提醒与自动停用、费用护栏与备用模型降级、记忆治理与私密锁定、跨端端到端加密同步、设备操控审计与文件快照回滚、Windows / Android 后台定时任务。保留 3.6.0 安装加固、独立修改窗口与同用户单安装清理。Windows Setup（x64）、Android APK（versionCode 3016）、Linux AppImage / deb / tar.gz 同步升级 3.7.0。",
+  "summary": "3.7.0 正式版：外观永久新版、输入框与消息气泡换行修复、Agent 直接剪视频/改图片/管理文件、每个模型/API 真实品牌专属头像、API 余额阈值与费用护栏、记忆治理、跨端加密同步、后台定时任务；三端同步。",
+  "pubDate": "2027-01-02",
+  "published": "2027-01-02",
+  "date": "2027-01-02",
+  "windows": "https://aka.doubaocdn.com/s/inXn2ErnVD",
+  "setup": "https://aka.doubaocdn.com/s/inXn2ErnVD",
+  "windowsSetup": "https://aka.doubaocdn.com/s/inXn2ErnVD",
+  "url": "https://aka.doubaocdn.com/s/inXn2ErnVD",
+  "android": "https://aka.doubaocdn.com/s/4lwECsEakh",
+  "apk": "https://aka.doubaocdn.com/s/4lwECsEakh",
+  "linux": "https://aka.doubaocdn.com/s/s2QIFTXaRl",
+  "appimage": "https://aka.doubaocdn.com/s/s2QIFTXaRl",
+  "linuxDeb": "https://aka.doubaocdn.com/s/hKcguqUz0V",
+  "linuxTar": "https://aka.doubaocdn.com/s/ScZBmHH846",
   "server": "",
   "serverVersion": "",
   "force": false,
   "channel": "stable",
-  "beta": false,
   "downloadPage": "https://gwqdm.github.io/AG-Launcher/",
   "site": {
     "downloadPage": "https://gwqdm.github.io/AG-Launcher/",
     "homepage": "https://gwqdm.github.io/AG-Launcher/"
   },
   "downloads": {
-    "windowsSetup": "https://aka.doubaocdn.com/s/gfE3cFRtvJ",
-    "setup": "https://aka.doubaocdn.com/s/gfE3cFRtvJ",
-    "windows": "https://aka.doubaocdn.com/s/gfE3cFRtvJ",
-    "android": "https://aka.doubaocdn.com/s/UIzu5Cyg0I",
-    "apk": "https://aka.doubaocdn.com/s/UIzu5Cyg0I",
-    "linux_appimage": "https://aka.doubaocdn.com/s/6Nj6w0zYtd",
-    "linux": "https://aka.doubaocdn.com/s/6Nj6w0zYtd",
-    "linux_deb": "https://aka.doubaocdn.com/s/lh6Bg2HC7z",
-    "linux_tar": "https://aka.doubaocdn.com/s/VbP2erADFh",
-    "sha256sums": "https://aka.doubaocdn.com/s/B3FmddLmXp",
-    "notes": "https://aka.doubaocdn.com/s/20uG3RUaow"
+    "windowsSetup": "https://aka.doubaocdn.com/s/inXn2ErnVD",
+    "setup": "https://aka.doubaocdn.com/s/inXn2ErnVD",
+    "windows": "https://aka.doubaocdn.com/s/inXn2ErnVD",
+    "android": "https://aka.doubaocdn.com/s/4lwECsEakh",
+    "apk": "https://aka.doubaocdn.com/s/4lwECsEakh",
+    "linux_appimage": "https://aka.doubaocdn.com/s/s2QIFTXaRl",
+    "linux": "https://aka.doubaocdn.com/s/s2QIFTXaRl",
+    "linux_deb": "https://aka.doubaocdn.com/s/hKcguqUz0V",
+    "linux_tar": "https://aka.doubaocdn.com/s/ScZBmHH846",
+    "sha256sums": "https://aka.doubaocdn.com/s/8bXuBWLxUw",
+    "notes": "https://aka.doubaocdn.com/s/aKJ0YWVul7"
   },
   "sha256": {
-    "setup": "c85a8765d176df404d0d6667c217f058b4cb270a6e44c12650f687e4adde4bd5",
-    "windows": "c85a8765d176df404d0d6667c217f058b4cb270a6e44c12650f687e4adde4bd5",
-    "apk": "1a33001fcb451b4768c7c3b3e7e310fc76ccd3e330babf2919edd315a348c02c",
-    "android": "1a33001fcb451b4768c7c3b3e7e310fc76ccd3e330babf2919edd315a348c02c",
-    "appimage": "33513e03ab8a20189f218eda74fd55f6e12bb9453c110e8cd046c17a8dd062ba",
-    "linux_appimage": "33513e03ab8a20189f218eda74fd55f6e12bb9453c110e8cd046c17a8dd062ba",
-    "deb": "079b749620c61ee3eff01f438c3bc99a4bdc2ba67017e168884c1644b99607cb",
-    "linux_deb": "079b749620c61ee3eff01f438c3bc99a4bdc2ba67017e168884c1644b99607cb",
-    "tar": "554f1eac71599c7a950c818faf9e04d7e51eb59fcfc9e4b92cf726fafcd782ec",
-    "linux_tar": "554f1eac71599c7a950c818faf9e04d7e51eb59fcfc9e4b92cf726fafcd782ec"
+    "setup": "9448d51ee24eaf41b0e227c72c9110f684483b97a0512661e6fd989d576cfd23",
+    "windows": "9448d51ee24eaf41b0e227c72c9110f684483b97a0512661e6fd989d576cfd23",
+    "apk": "c40d3d26dfdb576428bf1f3ec8f2e6e0a5780e8bdc9ea86fee66414841381a98",
+    "android": "c40d3d26dfdb576428bf1f3ec8f2e6e0a5780e8bdc9ea86fee66414841381a98",
+    "appimage": "a0072c06518d56d046bc661673f6b91821637bede76577c8b195658d536322ac",
+    "linux_appimage": "a0072c06518d56d046bc661673f6b91821637bede76577c8b195658d536322ac",
+    "deb": "638bf5286702b66d925cf9a409f86d5d4cc25cb6b08470fd108ca3a3f06b242e",
+    "linux_deb": "638bf5286702b66d925cf9a409f86d5d4cc25cb6b08470fd108ca3a3f06b242e",
+    "tar": "45b50ebfe24d5c0167fb90193a52f12423ff03292c62729d87715f0341e3539a",
+    "linux_tar": "45b50ebfe24d5c0167fb90193a52f12423ff03292c62729d87715f0341e3539a"
   },
   "sizes": {
-    "setup": 84976831,
-    "windows": 84976831,
-    "apk": 17285094,
-    "android": 17285094,
-    "appimage": 123424072,
-    "linux_appimage": 123424072,
-    "deb": 85514970,
-    "linux_deb": 85514970,
-    "tar": 116523053,
-    "linux_tar": 116523053
+    "setup": 84997591,
+    "windows": 84997591,
+    "apk": 17369737,
+    "android": 17369737,
+    "appimage": 123526441,
+    "linux_appimage": 123526441,
+    "deb": 85817188,
+    "linux_deb": 85817188,
+    "tar": 96484780,
+    "linux_tar": 96484780
   },
   "points": [
-    "Windows 安装写入加固：安装前结束旧版本与 adb 残留进程、检查安装目录可写并彻底清理旧文件；核心文件写入后校验主程序、app.asar 与卸载程序，失败会给出明确原因而不是装到一半失败",
-    "每次安装、修复、移动或重新安装都会把程序、桌面、开始菜单与卸载项图标恢复为 AG 启动台专属紫色星芒图标，并把开始菜单分类写为「高效工作」（Category=5）",
-    "接入 Windows 11 自带「设置 → 应用 → 安装的应用」：省略号菜单出现「修改 / 卸载」，点击修改运行 AG启动台.exe --maintenance",
-    "「修改」改为独立 620×800 的「修改 AG启动台」窗口，单独任务栏项，不嵌入主界面遮罩；主程序已运行时从 Windows 设置点修改会直接弹出这个独立窗口，冷启动只打开维护窗口",
-    "独立窗口提供 6 项维护：一键移动位置、修复安装（图标/快捷方式/卸载项/分类/清点重复安装）、重新安装（下载并校验最新正式版后静默覆盖）、打开安装目录、清理旧版本残留、卸载 AG启动台（Windows 标准卸载向导）",
-    "修复启动误弹崩溃窗口：不再因为 ag-running.marker 停在 running 就弹出「上次启动异常退出」，只有本次运行真实未捕获异常或主界面渲染进程异常退出才显示崩溃信息",
-    "同一 Windows 用户只保留一个 AG 启动台：安装结束与启动 1.5 秒后后台清点注册表、常见目录、快捷方式与固定磁盘浅层目录；多版本保留最高版本，同版本保留当前/最新写入的一份，其余结束进程后删除",
-    "重复安装删除遇到安全软件或索引服务短暂占用会重试约 30 秒，仍占用则退出后由独立系统进程补删，并把快捷方式、卸载信息和「高效工作」分类同步到保留版本",
-    "Windows Setup（x64）、Android APK（versionCode 3015）、Linux AppImage / deb / tar.gz 同步升级到 3.6.0 正式版"
+    "外观永久固定为「新版 · 纯色玻璃」：移除抽屉、顶栏与设置页的新版 / 旧版切换入口，旧本地配置、状态写入、跨端同步与配置导入一律强制新版",
+    "输入框与消息气泡换行修复：桌面与手机端短消息（如“你好”）单行显示，长消息超过对话框约一半后才折行，只有主动换行才换行；手机端输入框加宽到约半屏，长文本自动增高",
+    "Agent 直接动手：新增 image_edit / video_edit / media_info / file_ops，支持图片裁剪、旋转、压缩、转格式、调色、滤镜、中文水印、拼接，视频截取、拼接、变速、压缩、字幕、配乐、抽帧、转 GIF，以及读取 docx / xlsx / pptx / pdf、写文件、搜索、压缩解压等",
+    "聊天上传的图片 / 视频 / 文档会自动把真实本机路径交给 Agent；Windows 缺少 FFmpeg 时首次使用自动准备；首页新增“剪一段视频 / 改一张图片”入口，设置 → 工作与工具新增 Agent 能力卡片",
+    "每个模型 / API 使用真实品牌专属头像：内置 DeepSeek、通义千问、Kimi、智谱 GLM、文心一言、OpenAI、Claude、Gemini、Grok、Mistral、豆包、Workbuddy、Ollama、Llama、LM Studio、vLLM、LocalAI 等网络真实图标，模型中心、选择器、顶栏、侧栏、底部芯片与协作成员统一适配；未知服务商显示灰色“?”，手动上传头像优先",
+    "功能中心新增 API 余额与阈值：直接查询每个 API Key 账户余额，支持提醒线 / 预警线 / 停用线，低余额通知、自动停用与恢复后自动启用，支持自定义余额查询模板；另有费用护栏、单次任务限额、月预算硬停用与备用模型自动降级",
+    "记忆模式增强：记忆治理（待确认、合并、有效期、分类）、私密记忆自动锁定、私密锁定时不向对话注入记忆，以及本机快照与一键恢复",
+    "跨端加密同步：PBKDF2-SHA256 + AES-256-GCM 端到端加密快照，可同步对话、记忆、项目、设置与工作流，支持本机快照、WebDAV 与冲突策略；设备操控审计与文件快照回滚",
+    "后台定时任务：Windows 支持随系统登录静默驻留（--hidden）到点执行；Android 接入 AlarmManager 系统闹钟调度，应用被清理后由系统闹钟提醒补跑",
+    "保留 3.6.0 的 Windows 安装加固、专属图标与「高效工作」分类、独立「修改 AG启动台」窗口、启动误报修复与同用户单安装自动清理",
+    "Windows Setup（x64）、Android APK（versionCode 3016，arm64-v8a）、Linux AppImage / deb / tar.gz 同步发布 3.7.0 正式版"
   ],
-  "sha256sums": "https://aka.doubaocdn.com/s/B3FmddLmXp",
-  "releaseNotes": "https://aka.doubaocdn.com/s/20uG3RUaow",
+  "sha256sums": "https://aka.doubaocdn.com/s/8bXuBWLxUw",
+  "releaseNotes": "https://aka.doubaocdn.com/s/aKJ0YWVul7",
   "screenshots": [
     {
-      "url": "https://aka.doubaocdn.com/s/DGlaYW9zeY",
-      "title": "独立「修改 AG启动台」窗口（Windows 安装维护）",
-      "desc": "从 Windows 设置「修改」或冷启动 --maintenance 打开；6 项维护：一键移动位置、修复安装、重新安装、打开安装目录、清理旧版本残留、卸载 AG启动台。",
-      "version": "3.6.0"
+      "url": "https://aka.doubaocdn.com/s/CANRh1pWqk",
+      "title": "电脑端主对话 · DeepSeek 专属头像与单行气泡",
+      "desc": "选择 DeepSeek 后顶栏、侧栏与底部模型芯片显示蓝色鲸鱼 Logo；输入框约 690px 宽，“你好”等短消息单行显示。",
+      "version": "3.7.0"
     },
     {
-      "url": "https://aka.doubaocdn.com/s/F0ZC5oiUfo",
-      "title": "设置 → 更新与关于 · 更新源自绘下拉（电脑端）",
-      "desc": "更新源统一为自绘下拉，默认提供正式版与 Beta 版；5 连击当前版本号后解锁内测版。",
-      "version": "3.5.0"
+      "url": "https://aka.doubaocdn.com/s/jcc4fjyY3G",
+      "title": "模型中心 · 真实品牌专属头像（电脑端）",
+      "desc": "AG、DeepSeek、Kimi、Workbuddy、通义千问、GLM、文心、OpenAI、Claude、Gemini、Grok、Mistral 等全部使用网络真实图标，未知服务商显示“?”。",
+      "version": "3.7.0"
     },
     {
-      "url": "https://aka.doubaocdn.com/s/XvMImz867R",
-      "title": "功能中心 · 记忆模式（电脑端）",
-      "desc": "长期记忆独立于对话保存在本机，可切换公开 / 私密，支持分类、搜索、置顶与对话自动引用。",
-      "version": "3.5.0"
+      "url": "https://aka.doubaocdn.com/s/uUkGAkkPke",
+      "title": "设置 → 工作与工具 · Agent 能力",
+      "desc": "剪视频、改图片、管理文件、操作电脑 CUA、操作安卓、运行命令；本机 FFmpeg 就绪时显示版本，首次缺失自动准备。",
+      "version": "3.7.0"
     },
     {
-      "url": "https://aka.doubaocdn.com/s/VoKSuVJGAl",
-      "title": "记忆模式（手机端）",
-      "desc": "Android 端同样支持长期记忆、公开 / 私密切换与自绘分类下拉。",
-      "version": "3.5.0"
+      "url": "https://aka.doubaocdn.com/s/xvRnQu5QQ7",
+      "title": "功能中心 · API 余额与阈值",
+      "desc": "直接查询 API Key 账户余额，支持提醒线 / 预警线 / 停用线、低余额通知、自动停用与恢复自动启用。",
+      "version": "3.7.0"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/MFIscsVLqk",
+      "title": "功能中心 · 跨端加密同步",
+      "desc": "PBKDF2-SHA256 + AES-256-GCM 端到端加密快照，本机快照与 WebDAV 可选，支持对话、记忆、项目、设置与工作流。",
+      "version": "3.7.0"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/dG7hNi6XOH",
+      "title": "功能中心 · 后台定时任务",
+      "desc": "Windows 随系统登录后台驻留，Android 接入系统闹钟调度；错过自动补跑，失败自动重试。",
+      "version": "3.7.0"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/GBinDm6hMc",
+      "title": "功能中心 · 记忆模式与记忆治理",
+      "desc": "长期记忆公开 / 私密切换，私密首次启用先设置并确认数字密码；支持待确认、合并、有效期与自动锁定。",
+      "version": "3.7.0"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/ITIfn1pUUq",
+      "title": "手机端 · 模型中心真实品牌头像",
+      "desc": "安卓端模型中心同样使用各自专属的真实品牌图标，白底圆角承载，AG 智能体保留专属渐变星芒。",
+      "version": "3.7.0"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/TNDUl7cfMd",
+      "title": "手机端主对话 · DeepSeek 头像与半屏宽输入框",
+      "desc": "手机端输入框约 217px（屏幕约 55%），短消息单行显示，长文本自动增高并自然折行。",
+      "version": "3.7.0"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/abKwDblUYU",
+      "title": "工作模式 · 剪一段视频 / 改一张图片入口",
+      "desc": "首页点“剪一段视频”或“改一张图片”自动切到工作模式并填入提示词，由 Agent 调用本机媒体工具直接执行。",
+      "version": "3.7.0"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/hI3juoQzuI",
+      "title": "设置 · 外观固定新版与「未更新」状态",
+      "desc": "界面外观固定为“新版 · 纯色玻璃”，旧版外观不再提供切换；设置页右上角显示“未更新”。",
+      "version": "3.7.0"
     }
   ]
 }
