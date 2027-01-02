@@ -1,0 +1,64 @@
+name: Publish AG Launcher 3.7.0 manifest, page and checksums
+
+on:
+  push:
+    paths:
+      - '.deploy/version-3.7.0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Fetch 3.7.0 manifest, page and checksums
+        run: |
+          set -e
+          fetch() {
+            url="$1"; out="$2"
+            for n in 1 2 3 4 5; do
+              echo "fetch $out attempt $n"
+              if timeout 45s curl -fsSL --connect-timeout 12 --max-time 40 --retry 2 --retry-delay 2 "$url&n=$n" -o "$out.tmp"; then
+                mv "$out.tmp" "$out"; return 0
+              fi
+              sleep 2
+            done
+            return 1
+          }
+          fetch 'https://aka.doubaocdn.com/s/dpZyCI9c24?v=370' version.json
+          fetch 'https://aka.doubaocdn.com/s/NcUrdOvYt6?v=370' index.html
+          fetch 'https://aka.doubaocdn.com/s/PfoUVlCs12?v=370' SHA256SUMS.txt
+          python3 - <<'PY'
+          import json
+          d = json.load(open('version.json'))
+          assert d['version'] == '3.7.0' and d['latest'] == '3.7.0' and d['channel'] == 'stable'
+          assert d['sizes']['apk'] == 17369737 and d['sizes']['setup'] == 84997591
+          assert d['sha256']['setup'].startswith('9448d51e') and d['sha256']['apk'].startswith('c40d3d26')
+          assert d['setup'].endswith('/inXn2ErnVD') and d['apk'].endswith('/4lwECsEakh')
+          assert len(d['points']) == 11 and len(d['screenshots']) == 11
+          PY
+          grep -q '当前版本 3.7.0 已更新' index.html
+          grep -q 'inXn2ErnVD' index.html
+          grep -q '4lwECsEakh' index.html
+          grep -q 's2QIFTXaRl' index.html
+          grep -q 'hKcguqUz0V' index.html
+          grep -q 'ScZBmHH846' index.html
+          grep -q 'versionCode 3016' index.html
+          grep -q '每个模型有自己的脸' index.html
+          grep -q '修改 AG启动台' index.html
+          grep -q '已更新' index.html
+          grep -q '9448d51e' SHA256SUMS.txt
+          grep -q 'c40d3d26' SHA256SUMS.txt
+      - name: Commit manifest, page and checksums
+        run: |
+          git config user.name 'GWQdm'
+          git config user.email 'GWQdm@users.noreply.github.com'
+          git add version.json index.html SHA256SUMS.txt
+          if git diff --cached --quiet; then echo 'no change'; exit 0; fi
+          git commit -m 'Publish AG Launcher 3.7.0 manifest, page and checksums'
+          git push
