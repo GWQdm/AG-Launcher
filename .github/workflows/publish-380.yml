@@ -1,0 +1,68 @@
+name: Publish AG Launcher 3.8.0 manifest, page and checksums
+
+on:
+  push:
+    paths:
+      - '.deploy/version-3.8.0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Fetch 3.8.0 manifest, page and checksums
+        run: |
+          set -e
+          fetch() {
+            url="$1"; out="$2"
+            for n in 1 2 3 4 5; do
+              echo "fetch $out attempt $n"
+              if timeout 45s curl -fsSL --connect-timeout 12 --max-time 40 --retry 2 --retry-delay 2 "$url&n=$n" -o "$out.tmp"; then
+                mv "$out.tmp" "$out"; return 0
+              fi
+              sleep 2
+            done
+            return 1
+          }
+          fetch 'https://aka.doubaocdn.com/s/iHV7JmkwwK?v=380' version.json
+          fetch 'https://aka.doubaocdn.com/s/279fgrQ4V5?v=380' index.html
+          fetch 'https://aka.doubaocdn.com/s/JpoBa3sM2p?v=380' SHA256SUMS.txt
+          python3 - <<'PY'
+          import json
+          d = json.load(open('version.json'))
+          assert d['version'] == '3.8.0' and d['latest'] == '3.8.0' and d['channel'] == 'stable'
+          assert d['sizes']['apk'] == 17396582 and d['sizes']['setup'] == 85197208
+          assert d['sha256']['setup'].startswith('ff2e1e3f') and d['sha256']['apk'].startswith('5410e1b4')
+          assert d['setup'].endswith('/QEmjaqrlvw') and d['apk'].endswith('/eCV4VlMaU6')
+          assert d['appimage'].endswith('/sHIG2NSxkP') and d['linuxDeb'].endswith('/vemdDLPKTp') and d['linuxTar'].endswith('/EYTdyMcOLg')
+          assert len(d['points']) == 6 and len(d['screenshots']) == 8
+          PY
+          grep -q '当前版本 3.8.0 已更新' index.html
+          grep -q 'QEmjaqrlvw' index.html
+          grep -q 'eCV4VlMaU6' index.html
+          grep -q 'sHIG2NSxkP' index.html
+          grep -q 'vemdDLPKTp' index.html
+          grep -q 'EYTdyMcOLg' index.html
+          grep -q 'versionCode 3019' index.html
+          grep -q '持续模式' index.html
+          grep -q '无限模式' index.html
+          grep -q 'ff2e1e3f' index.html
+          grep -q '已更新' index.html
+          ! grep -q 'n3qPnPB5M0' index.html
+          ! grep -q 'e7nanZDT83' index.html
+          grep -q 'ff2e1e3f' SHA256SUMS.txt
+          grep -q '5410e1b4' SHA256SUMS.txt
+      - name: Commit manifest, page and checksums
+        run: |
+          git config user.name 'GWQdm'
+          git config user.email 'GWQdm@users.noreply.github.com'
+          git add version.json index.html SHA256SUMS.txt
+          if git diff --cached --quiet; then echo 'no change'; exit 0; fi
+          git commit -m 'Publish AG Launcher 3.8.0 manifest, page and checksums'
+          git push
