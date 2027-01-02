@@ -1,21 +1,21 @@
 {
-  "version": "3.7.2",
-  "latest": "3.7.2",
-  "notes": "AG 启动台 3.7.2 正式版：修复公网通道默认地址，内置「GWQ 智能 AI 模型（公网网关）」的 Base URL 与免请求头备用地址统一切换为固定公网地址 https://yo7x3z2dxrmcacy7ibumw6jalm.srv.us，旧临时隧道地址失效后无需手动配置即可恢复对话；精简模型列表，移除多余且已不可用的旧内置「AG 智能体」入口，只保留可用的 GWQ 智能 AI 模型（公网网关）；升级前选中旧 AG 智能体或协作/群聊/自动路由中保存旧内置模型 ID 的配置，读取后自动迁移到 GWQ 智能 AI 模型；清理旧入口文案与默认值，默认模型、消息头像、群聊成员、翻译模型全部指向 GWQ 智能 AI 模型。Windows Setup（x64）、Android APK（versionCode 3018，arm64-v8a）、Linux AppImage / deb / tar.gz 同步发布 3.7.2。",
-  "summary": "3.7.2 正式版：公网默认地址切换为固定公网网关，恢复零配置对话；移除多余且不可用的旧 AG 智能体，只保留可用的 GWQ 智能 AI 模型，旧配置自动迁移；三端同步。",
+  "version": "3.8.0",
+  "latest": "3.8.0",
+  "notes": "AG 启动台 3.8.0 正式版：把算力调整从摆设改为真实生效——0–100 连续控制携带上下文与记忆轮数、输出 token 上限及 temperature / top_p 采样参数，算力越低越省 token 与费用，算力越高越完整深入，每一档都在对应预算内附带优先保证最高质量的提示，面板实时显示输出上限与记忆轮数；新增持续模式：在 设置 → 工作与工具 → 算力增强 打开后，算力拉满到 100 再继续向右拉约 1 秒进入，进入后任务失败不会自动结束而是持续重试，用户明确说「失败就停止 / 不要重试 / 最多试 N 次」时则按要求停止；新增无限模式：打开后 AI 完成初稿会自己阅读、体验和检查，发现问题继续修改并再次自检，直到找不出明确破绽才交付，对话模式为完整闭环，工作模式加入完成后自检要求。Windows Setup（x64）、Android APK（versionCode 3019，arm64-v8a）、Linux AppImage / deb / tar.gz 同步发布 3.8.0。",
+  "summary": "3.8.0 正式版：算力 0–100 真实生效，新增右拉持续模式（失败自动重试，用户要求失败即停除外）与交付前无限自检修改模式；设置页新增算力增强开关，三端同步发布。",
   "pubDate": "2027-01-02",
   "published": "2027-01-02",
   "date": "2027-01-02",
-  "windows": "https://aka.doubaocdn.com/s/n3qPnPB5M0",
-  "setup": "https://aka.doubaocdn.com/s/n3qPnPB5M0",
-  "windowsSetup": "https://aka.doubaocdn.com/s/n3qPnPB5M0",
-  "url": "https://aka.doubaocdn.com/s/n3qPnPB5M0",
-  "android": "https://aka.doubaocdn.com/s/e7nanZDT83",
-  "apk": "https://aka.doubaocdn.com/s/e7nanZDT83",
-  "linux": "https://aka.doubaocdn.com/s/oCYE4TnzjG",
-  "appimage": "https://aka.doubaocdn.com/s/oCYE4TnzjG",
-  "linuxDeb": "https://aka.doubaocdn.com/s/f17mv8ufqd",
-  "linuxTar": "https://aka.doubaocdn.com/s/BW6Uwm513P",
+  "windows": "https://aka.doubaocdn.com/s/QEmjaqrlvw",
+  "setup": "https://aka.doubaocdn.com/s/QEmjaqrlvw",
+  "windowsSetup": "https://aka.doubaocdn.com/s/QEmjaqrlvw",
+  "url": "https://aka.doubaocdn.com/s/QEmjaqrlvw",
+  "android": "https://aka.doubaocdn.com/s/eCV4VlMaU6",
+  "apk": "https://aka.doubaocdn.com/s/eCV4VlMaU6",
+  "linux": "https://aka.doubaocdn.com/s/sHIG2NSxkP",
+  "appimage": "https://aka.doubaocdn.com/s/sHIG2NSxkP",
+  "linuxDeb": "https://aka.doubaocdn.com/s/vemdDLPKTp",
+  "linuxTar": "https://aka.doubaocdn.com/s/EYTdyMcOLg",
   "server": "",
   "serverVersion": "",
   "force": false,
@@ -26,123 +26,99 @@
     "homepage": "https://gwqdm.github.io/AG-Launcher/"
   },
   "downloads": {
-    "windowsSetup": "https://aka.doubaocdn.com/s/n3qPnPB5M0",
-    "setup": "https://aka.doubaocdn.com/s/n3qPnPB5M0",
-    "windows": "https://aka.doubaocdn.com/s/n3qPnPB5M0",
-    "android": "https://aka.doubaocdn.com/s/e7nanZDT83",
-    "apk": "https://aka.doubaocdn.com/s/e7nanZDT83",
-    "linux_appimage": "https://aka.doubaocdn.com/s/oCYE4TnzjG",
-    "linux": "https://aka.doubaocdn.com/s/oCYE4TnzjG",
-    "linux_deb": "https://aka.doubaocdn.com/s/f17mv8ufqd",
-    "linux_tar": "https://aka.doubaocdn.com/s/BW6Uwm513P",
-    "sha256sums": "https://aka.doubaocdn.com/s/4nPXRivawj",
-    "notes": "https://aka.doubaocdn.com/s/a8USYdw3qZ"
+    "windowsSetup": "https://aka.doubaocdn.com/s/QEmjaqrlvw",
+    "setup": "https://aka.doubaocdn.com/s/QEmjaqrlvw",
+    "windows": "https://aka.doubaocdn.com/s/QEmjaqrlvw",
+    "android": "https://aka.doubaocdn.com/s/eCV4VlMaU6",
+    "apk": "https://aka.doubaocdn.com/s/eCV4VlMaU6",
+    "linux_appimage": "https://aka.doubaocdn.com/s/sHIG2NSxkP",
+    "linux": "https://aka.doubaocdn.com/s/sHIG2NSxkP",
+    "linux_deb": "https://aka.doubaocdn.com/s/vemdDLPKTp",
+    "linux_tar": "https://aka.doubaocdn.com/s/EYTdyMcOLg",
+    "sha256sums": "https://aka.doubaocdn.com/s/jQg2ZTPtz7",
+    "notes": "https://aka.doubaocdn.com/s/I1d1PSTVqH"
   },
   "sha256": {
-    "setup": "9139d4c60749932e436533c5985a031b756af7cc3aea5f1a9e39e4192d20b767",
-    "windows": "9139d4c60749932e436533c5985a031b756af7cc3aea5f1a9e39e4192d20b767",
-    "apk": "ea72af6a4ef2a4e99397e37f397d8b54e3c2077587337e7890f292054a56c0bf",
-    "android": "ea72af6a4ef2a4e99397e37f397d8b54e3c2077587337e7890f292054a56c0bf",
-    "appimage": "cf486b9ba766a980e7b0a92970ac36a22fead2442479c6eb2ecade1c5aee38bf",
-    "linux_appimage": "cf486b9ba766a980e7b0a92970ac36a22fead2442479c6eb2ecade1c5aee38bf",
-    "deb": "7798e0c861fbc4ad93318430544d70a094e0b972042b022d6608d237912e3b84",
-    "linux_deb": "7798e0c861fbc4ad93318430544d70a094e0b972042b022d6608d237912e3b84",
-    "tar": "54020690e8a69a66f5f89a49246d87beabc539651dd5aa3a0f6aac2cb9299b98",
-    "linux_tar": "54020690e8a69a66f5f89a49246d87beabc539651dd5aa3a0f6aac2cb9299b98"
+    "setup": "ff2e1e3f8aee0613c56ce3352ef3c064f685d16c26cc5f8847a0ffa700184247",
+    "windows": "ff2e1e3f8aee0613c56ce3352ef3c064f685d16c26cc5f8847a0ffa700184247",
+    "apk": "5410e1b439c3bd547271a66c99cd679cdef21ee28f07d7fde34282abf8b654ea",
+    "android": "5410e1b439c3bd547271a66c99cd679cdef21ee28f07d7fde34282abf8b654ea",
+    "appimage": "6e6291b26a0ced30f0d56fffb09e7b3348df9e0a8a3f128e903e30e4cc40227a",
+    "linux_appimage": "6e6291b26a0ced30f0d56fffb09e7b3348df9e0a8a3f128e903e30e4cc40227a",
+    "deb": "358bc5ac092315053f8f78ed818e88b32f21170911227d5ed8531ae3a6674e9f",
+    "linux_deb": "358bc5ac092315053f8f78ed818e88b32f21170911227d5ed8531ae3a6674e9f",
+    "tar": "bf28f70964c2d9e53984a7d22530968f6ac210da11fbf7d97270b4283feabbdf",
+    "linux_tar": "bf28f70964c2d9e53984a7d22530968f6ac210da11fbf7d97270b4283feabbdf"
   },
   "sizes": {
-    "setup": 84955258,
-    "windows": 84955258,
-    "apk": 17384468,
-    "android": 17384468,
-    "appimage": 123546786,
-    "linux_appimage": 123546786,
-    "deb": 85524924,
-    "linux_deb": 85524924,
-    "tar": 116632490,
-    "linux_tar": 116632490
+    "setup": 85197208,
+    "windows": 85197208,
+    "apk": 17396582,
+    "android": 17396582,
+    "appimage": 123554954,
+    "linux_appimage": 123554954,
+    "deb": 86189796,
+    "linux_deb": 86189796,
+    "tar": 116649592,
+    "linux_tar": 116649592
   },
   "points": [
-    "修复公网通道默认地址：内置「GWQ 智能 AI 模型（公网网关）」的默认 Base URL 与免请求头备用地址统一切换为固定公网地址 https://yo7x3z2dxrmcacy7ibumw6jalm.srv.us，旧临时隧道地址失效后无需手动配置即可恢复对话",
-    "精简模型列表：移除多余且已不可用的旧内置「AG 智能体」入口，界面、模型选择器、模型中心、设置页与翻译列表只保留可用的「GWQ 智能 AI 模型（公网网关）」内置通道",
-    "旧配置自动迁移：升级前选中旧 AG 智能体、或协作 / 群聊 / 自动路由里保存了旧内置模型 ID 的配置，读取后自动迁移到 GWQ 智能 AI 模型（公网网关），不需要清除本地数据或重新安装",
-    "清理旧入口文案与默认值：默认模型、消息头像、群聊成员、翻译模型与演示提示全部指向 GWQ 智能 AI 模型，不再出现失效的旧内置网关或旧地址",
-    "公网网关根路径新增官网入口与在线体验页：打开公网地址即可一键跳转 AG 官网，也可以在页面里直接简单对话调用 GWQ 智能 AI 模型（服务端由站长电脑上的网关转发）",
-    "Windows Setup（x64）、Android APK（versionCode 3018，arm64-v8a）、Linux AppImage / deb / tar.gz 同步发布 3.7.2 正式版"
+    "算力调整真实生效：0–100 连续控制实际请求参数，动态裁剪上下文与记忆轮数、设置输出 token 上限并调整 temperature / top_p；越小越省 token 与费用，越大越完整深入",
+    "每一档都附带预算内优先保证最高质量的提示，面板实时显示输出上限、记忆轮数与估算上下文 tokens；算力设置保存并在升级后保留",
+    "新增持续模式：先在 设置 → 工作与工具 → 算力增强 打开，算力拉满到 100 后继续向右拉约 1 秒进入；任务失败不会自动结束，而是自动继续重试；你明确要求「失败就停止 / 不要重试 / 最多试 N 次」时按要求停止",
+    "新增无限模式：在设置中打开后，对话回答与代码会按「初稿 → AI 自己阅读、体验和检查 → 发现问题修改 → 再次自检」循环，直到找不出明确破绽才交付；工作模式也加入完成后自检要求",
+    "持续模式与无限模式在输入区与模型面板显示明确标记，支持电脑端与手机端；模型与算力面板同步显示真实预算读数与右拉持续模式进度",
+    "Windows Setup（x64）、Android APK（versionCode 3019，arm64-v8a）、Linux AppImage / deb / tar.gz 同步发布 3.8.0 正式版"
   ],
-  "sha256sums": "https://aka.doubaocdn.com/s/4nPXRivawj",
-  "releaseNotes": "https://aka.doubaocdn.com/s/a8USYdw3qZ",
+  "sha256sums": "https://aka.doubaocdn.com/s/jQg2ZTPtz7",
+  "releaseNotes": "https://aka.doubaocdn.com/s/I1d1PSTVqH",
   "screenshots": [
     {
-      "url": "https://aka.doubaocdn.com/s/78045EiA8w",
-      "title": "电脑端主对话 · GWQ 智能 AI 模型自动跟随最新版",
-      "desc": "全新安装默认选中 GWQ 智能 AI 模型（gwq-own:latest），零配置直接对话；思考过程可展开、用户消息靠右显示。",
-      "version": "3.7.1"
+      "url": "https://aka.doubaocdn.com/s/zYGuGIjvVh",
+      "title": "电脑端算力弹窗 · 算力拉满 100 与 Ultra",
+      "desc": "算力面板显示「Ultra · 100」与真实参数读数：输出上限 4,096 tokens、记忆 16 轮（约 5,647 tokens）、最高质量。",
+      "version": "3.8.0"
     },
     {
-      "url": "https://aka.doubaocdn.com/s/pMp52xhK8h",
-      "title": "模型选择器 · GWQ 智能 AI 模型",
-      "desc": "固定显示「GWQ 智能 AI 模型」，右侧标注「云端 · 自动跟随最新版」；显示名随服务端 tags 自动更新为 GWQ-3B vN。",
+      "url": "https://aka.doubaocdn.com/s/k07TuxAb7K",
+      "title": "电脑端算力弹窗 · 30 档预算读数",
+      "desc": "调到 30 档后显示「标准 · 30」与输出上限 608 tokens、记忆 6 轮（约 1,529 tokens）、省 token，真实请求参数同步降低。",
+      "version": "3.8.0"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/ie3hTbVJAk",
+      "title": "电脑端设置 · 算力增强",
+      "desc": "设置 → 工作与工具 → 算力增强：持续模式与无限模式开关，开启后才会生效；说明写清持续模式右拉 1 秒进入与失败自动重试规则。",
+      "version": "3.8.0"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/hinF2eulZS",
+      "title": "电脑端 · 持续模式已激活",
+      "desc": "算力 100 后继续向右拉约 1 秒进入持续模式，进度条显示「持续模式已开启 · 失败自动继续重试，不结束任务」，输入区显示持续标记。",
+      "version": "3.8.0"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/zkB5GR3eDU",
+      "title": "手机端 · 模型与算力面板",
+      "desc": "手机端同步真实算力读数、Ultra 档位与持续模式提示，模型与算力面板布局适配手机屏幕。",
+      "version": "3.8.0"
+    },
+    {
+      "url": "https://aka.doubaocdn.com/s/78045EiA8w",
+      "title": "电脑端主对话 · GWQ 智能 AI 模型",
+      "desc": "保留 GWQ 智能 AI 模型零配置对话，思考过程可展开、用户消息靠右。",
       "version": "3.7.1"
     },
     {
       "url": "https://aka.doubaocdn.com/s/A6xLkrkeM7",
-      "title": "手机端主对话 · GWQ 智能 AI 模型零配置对话",
-      "desc": "4G 流量也可直接使用同一套公网默认值，不需要与电脑同一 WiFi。",
+      "title": "手机端主对话 · GWQ 智能 AI 模型",
+      "desc": "手机端继续使用同一套公网网关默认值，4G 流量也可零配置对话。",
       "version": "3.7.1"
     },
     {
       "url": "https://aka.doubaocdn.com/s/u4KE3PruGY",
       "title": "手机端模型选择器 · 自绘 Windows 风格下拉",
-      "desc": "继续使用 AG 自绘的 Windows 风格锚定下拉浮层，不调用安卓原生选择器。",
-      "version": "3.7.1"
-    },
-    {
-      "url": "https://aka.doubaocdn.com/s/3J1nKa8lh8",
-      "title": "电脑端修复 · 用户消息靠右与思考过程展开",
-      "desc": "修复用户消息靠左显示；思考过程改为显式展开 / 收起按钮，桌面端可正常查看。",
-      "version": "3.7.1"
-    },
-    {
-      "url": "https://aka.doubaocdn.com/s/hjUP8x1t2Q",
-      "title": "手机端 · 思考过程与消息气泡",
-      "desc": "手机端保持原有展开方式，消息气泡右对齐、短消息单行。",
-      "version": "3.7.1"
-    },
-    {
-      "url": "https://aka.doubaocdn.com/s/jcc4fjyY3G",
-      "title": "模型中心 · 真实品牌专属头像（电脑端）",
-      "desc": "AG、DeepSeek、Kimi、Workbuddy、通义千问、GLM、文心、OpenAI、Claude、Gemini、Grok、Mistral 等全部使用网络真实图标，未知服务商显示“?”。",
-      "version": "3.7.1"
-    },
-    {
-      "url": "https://aka.doubaocdn.com/s/uUkGAkkPke",
-      "title": "设置 → 工作与工具 · Agent 能力",
-      "desc": "剪视频、改图片、管理文件、操作电脑 CUA、操作安卓、运行命令；本机 FFmpeg 就绪时显示版本，首次缺失自动准备。",
-      "version": "3.7.1"
-    },
-    {
-      "url": "https://aka.doubaocdn.com/s/xvRnQu5QQ7",
-      "title": "功能中心 · API 余额与阈值",
-      "desc": "直接查询 API Key 账户余额，支持提醒线 / 预警线 / 停用线、低余额通知、自动停用与恢复自动启用。",
-      "version": "3.7.1"
-    },
-    {
-      "url": "https://aka.doubaocdn.com/s/MFIscsVLqk",
-      "title": "功能中心 · 跨端加密同步",
-      "desc": "PBKDF2-SHA256 + AES-256-GCM 端到端加密快照，本机快照与 WebDAV 可选，支持对话、记忆、项目、设置与工作流。",
-      "version": "3.7.1"
-    },
-    {
-      "url": "https://aka.doubaocdn.com/s/dG7hNi6XOH",
-      "title": "功能中心 · 后台定时任务",
-      "desc": "Windows 随系统登录后台驻留，Android 接入系统闹钟调度；错过自动补跑，失败自动重试。",
-      "version": "3.7.1"
-    },
-    {
-      "url": "https://aka.doubaocdn.com/s/hI3juoQzuI",
-      "title": "设置 · 外观固定新版与「未更新」状态",
-      "desc": "界面外观固定为“新版 · 纯色玻璃”，旧版外观不再提供切换；设置页右上角显示“未更新”。",
+      "desc": "手机端选择控件继续使用 AG 自绘 Windows 风格锚定下拉浮层。",
       "version": "3.7.1"
     }
   ]
